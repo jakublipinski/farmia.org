@@ -40,7 +40,8 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
 
 - **Bootstrap zostaje.** Motyw Touche jest dostarczony jako skompilowane bundle CSS/JS, bez
   procesu budowania SCSS. Nowe elementy składamy z komponentów i klas utility Bootstrapa 5.3
-  (motyw ma m.in. style akordeonu). Własny CSS tylko w ostateczności, w osobnym małym pliku.
+  (motyw ma m.in. style akordeonu). Własny CSS tylko w ostateczności, w jednym małym pliku
+  `assets/css/custom.css`, z komentarzem przy każdej regule, po co jest.
 - **Strona jest dwujęzyczna (pl/en) i tak zostaje.** Każda nowa treść powstaje w obu językach
   naraz, w tym samym pliku `_data/*.yml` pod kluczami `pl` / `en`. Pracujemy po polsku,
   tłumaczenie angielskie proponowane równolegle.
@@ -58,4 +59,34 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   `_includes/offer.html` do `_includes/index.html` (bez nagłówka hero), a nie włączona przez
   `include`, żeby można ją było rozwijać niezależnie od podstrony Oferta. Teksty nadal pochodzą
   z `_data/offer.yml`, więc dublowana jest tylko struktura HTML.
+- **Pokoje nazywamy kolorem, z kwiatem w nawiasie**, np. „Biały (Rumianek)”, bo tak mówią o nich
+  goście i gospodarze. Katalogi z mediami pokoi mają angielskie nazwy kolorów:
+  `assets/img/rooms/<white|orange|yellow|red|green|blue|purple>/`. Mapowanie: white = Rumianek
+  (parter), orange = Nasturcja, yellow = Słonecznik, red = Mak, green = Mięta, blue = Chaber,
+  purple = Bez. Pomieszczenia wspólne parteru: salon (jadalnia, salon, przedpokój, kuchnia),
+  sauna, massage. Apartamenty na poddaszu domu: sunrise = Wschodni, sunset = Zachodni.
+  Zdjęcia i filmy pokoju leżą razem w jego katalogu; filmy trafiają do gita już
+  skompresowane (H.264, 30 kl./s, bez ścieżki dźwiękowej, bez metadanych), bo każda wersja
+  zostaje w historii. Uwaga na slow motion z DJI: plik 24 kl./s o podejrzanie długim czasie to
+  zwykle nagranie 60 kl./s odtwarzane w 24 (2,5× wolniej); sprawdzamy to porównując średnią
+  różnicę między kolejnymi klatkami z normalnym filmem i przyspieszamy przy kodowaniu
+  (`setpts=PTS/2.5`).
+- **Galerie obsługuje GLightbox** (CDN, przypięta wersja 3.3.0) zamiast bs5-lightbox, bo potrafi
+  mieszać zdjęcia i filmy MP4 w jednej galerii. Filmy odtwarza przez Plyr 3.7.8 z cdn.plyr.io.
+  Element galerii to `<a class="glightbox" data-gallery="…">`, bez `data-title`, bo galerie są
+  bez podpisów. Lightbox jest skonfigurowany pod filmy pionowe 9:16 (`videosWidth: '50vh'`,
+  `plyr.config.ratio: '9:16'`), bo GLightbox ignoruje szerokość per slajd przy resize i liczy
+  wysokość z globalnej proporcji. Film poziomy wymagałby osobnej instancji GLightbox z innym
+  selektorem. Skróty klawiszowe Plyr są wyłączone, żeby strzałki przełączały slajdy.
+- **Mapki pokoi są interaktywne bez zmian w SVG.** Mapki z Google Slides zostają obrazkami; nad
+  nimi szablon `_includes/room_map.html` nakłada przezroczyste, klikalne prostokąty pokoi z pozycjami
+  w procentach, liczonymi ze współrzędnych prostokątów w SVG (viewBox 960x540). Bez przycisków
+  i podpisów: kliknięcie pokoju otwiera galerię na cały ekran. Dane pokoi, współrzędne i lista
+  mediów są w `_data/rooms.yml`.
+- **Lewa część menu to kotwice do sekcji strony głównej**: Oferta (`#offer`), Cennik (`#pricing`),
+  Rezerwuj (`#reservation`). Linki mają postać `/<lang>/#kotwica`, więc działają też z podstron.
+  Identyfikatory siedzą w `_includes/index.html` (oferta, cennik) i `_includes/contact_form.html`
+  (formularz). Podstrony Spotkania, Warsztaty i Pracowakacje nie są już w menu; prowadzą do nich
+  karty „Wybierz swoją Farmię” na stronie głównej. Na telefonie rozwinięte menu zamyka się po
+  kliknięciu linku (skrypt w layoucie), bo kotwica nie przeładowuje strony.
 - **Zmiany wprowadzamy małymi krokami**, jedna rzecz na raz, z lokalnym buildem przed commitem.

@@ -3,6 +3,8 @@ en:
   meetings: Meetings
   workation: Workation
   offer: Offer
+  pricing: Pricing
+  book: Book now
   gallery: Gallery
   neighborhood: Neighborhood
   about: About Us
@@ -37,6 +39,8 @@ pl:
   meetings: Spotkania
   workation: Pracowakacje
   offer: Oferta
+  pricing: Cennik
+  book: Rezerwuj
   gallery: Zdjęcia
   neighborhood: Okolica
   about: O&nbsp;Nas
