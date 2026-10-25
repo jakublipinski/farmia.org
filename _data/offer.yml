@@ -18,19 +18,19 @@ en:
   offer6: |
     On the ground floor, there are:
     1. Hallway.
-    2. Chamomile room (double bed). Bathroom with shower. Pet-friendly room.
+    2. White Room (Chamomile). Double bed. Bathroom with shower. Pet-friendly room.
     3. Fully equipped kitchen with gas stove, electric oven, and dishwasher.
     4. Dining room and living room with a wood fireplace.
     5. Dry sauna.
     6. Massage room.
   offer7: |
-      On the attic, there are the following rooms, each equipped with a bathroom with a shower:
-      1. Nasturtium (two single beds).
-      2. Sunflower (two single beds and two mattresses in the mezzanine).
-      3. Poppy (two single beds in a separate bedroom and a sofa). Terrace. Air-conditioned.
-      4. Mint (two single beds in a separate bedroom and a sofa). Terrace. Air-conditioned.
-      5. Cornflower (two single beds and two mattresses in the mezzanine).
-      6. Lilac (two single beds).
+      In the attic, there are the following rooms, each with a bathroom with a shower:
+      1. Orange Room (Nasturtium). Two single beds.
+      2. Yellow Room (Sunflower). Two single beds and two mattresses on the mezzanine.
+      3. Red Room (Poppy). Two single beds in a separate bedroom and a sofa. Terrace. Air conditioning.
+      4. Green Room (Mint). Two single beds in a separate bedroom and a sofa. Terrace. Air conditioning.
+      5. Blue Room (Cornflower). Two single beds and two mattresses on the mezzanine.
+      6. Purple Room (Lilac). Two single beds.
       
       The building has underfloor heating and recuperation. The sauna is powered by an electric stove.
   offer8: The Barn
@@ -64,6 +64,9 @@ en:
   offer23: Internet access
   offer24: We offer wireless Internet (WiFi) in the main building, the house, and the barn. LTE cellular coverage is also available throughout the entire area.
 
+  map_ground: Ground floor plan of the main building
+  map_attic: Attic floor plan of the main building
+
   off_season: Off-season
   season: Long weekends, Holidays
   main_building: Rental of the Main Building (19 beds) per night
@@ -84,21 +87,21 @@ pl:
   offer6: |
     Na parterze znajdują się:
     1. Przedpokój.
-    2. Pokój Rumianek (łóżko dwuosobowe). Łazienka z prysznicem. Pokój psiolubny.
+    2. Pokój Biały (Rumianek). Łóżko dwuosobowe. Łazienka z prysznicem. Pokój psiolubny.
     3. W pełni wyposażona kuchnia z kuchenką gazową, elektrycznym piekarnikiem i zmywarką.
     4. Jadalnia i salon z kominkiem (kozą) opalanych drewnem.
     5. Sauna sucha.
     6. Pokój do masażu.
   offer7: |
       Na poddaszu znajdują się następujące pokoje, każdy wyposażony w łazienkę z prysznicem:
-      1. Nasturcja (dwa łóżka jednoosobowe).
-      2. Słonecznik (dwa łóżka jednoosobowe i dwa materace na antresoli).
-      3. Mak (dwa łóżka jednoosobowe w osobnej sypialni i kanapa). Taras. Klimatyzacja.
-      4. Mięta (dwa łóżka jednoosobowe w osobnej sypialni i kanapa). Taras. Klimatyzacja.
-      5. Chaber (dwa łóżka jednoosobowe i dwa materace na antresoli).
-      6. Bez (dwa łóżka jednoosobowe).
-      
-      W budynku jest ogrzewania podłogowe i rekuperacja. Sauna zasialana jest piecem elektrycznym.
+      1. Pokój Pomarańczowy (Nasturcja). Dwa łóżka jednoosobowe.
+      2. Pokój Żółty (Słonecznik). Dwa łóżka jednoosobowe i dwa materace na antresoli.
+      3. Pokój Czerwony (Mak). Dwa łóżka jednoosobowe w osobnej sypialni i kanapa. Taras. Klimatyzacja.
+      4. Pokój Zielony (Mięta). Dwa łóżka jednoosobowe w osobnej sypialni i kanapa. Taras. Klimatyzacja.
+      5. Pokój Niebieski (Chaber). Dwa łóżka jednoosobowe i dwa materace na antresoli.
+      6. Pokój Fioletowy (Bez). Dwa łóżka jednoosobowe.
+
+      W budynku jest ogrzewanie podłogowe i rekuperacja. Sauna zasilana jest piecem elektrycznym.
   offer8: Stodoła
   offer9: Nasza stodoła to wpisany do rejestru zabytków majsterszyk sztuki polskiego ciesielstwa. Udostępniamy tę powierzchnię na warsztaty, posiłki, spotkania.
   offer10: Udostępniamy gościom 200㎡ stodoły. Na podłodze jest tam betonowa posadzka. Stodoła oferuje chłód w upalne dni i osłonę przed wiatrem. Nie jest ogrzewana. Można tam oglądać filmy, porozmawiać podczas wspólnego posiłku, poćwiczyć jogę. Jest tam światło, elektryczność i bezprzewodowy dostęp do internetu.
@@ -126,6 +129,9 @@ pl:
 
   offer23: Internet
   offer24: Dysponujemy bezprzewodowym Internetem (WiFi) na terenie głównego budynku, domu i stodoły. Na całym obszarze dostępny jest również zasięg telefonii komórkowej LTE.
+
+  map_ground: Plan parteru głównego budynku
+  map_attic: Plan poddasza głównego budynku
 
   offer17: Cennik
   offer18: Wybierz swoją Farmię i skontaktuj się z nami aby omówić szczegóły.
