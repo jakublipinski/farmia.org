@@ -12,9 +12,9 @@ dog: 50
 en:
   offer: Offer
   offer2: What do we offer?
-  offer3: See what we have prepared for you during your stay at Farmia.
+  offer3: "We rent out the whole homestead exclusively, always to one group at a time. You have the entire main building at your disposal, as well as the barn and the whole farmyard. Larger groups can add one or two apartments in the attic of our house, each for up to four people. We do not rent out single rooms, and the price of the building does not depend on the number of guests. Bookings are for a minimum of two nights."
   offer4: Main building
-  offer5: "Our main building is a renovated old Prussian barn built of red brick. It comfortably hosts 19 people."
+  offer5: "Our main building is a freshly renovated old Prussian pigsty built of red brick. It has seven rooms, each with its own shower room, and sleeps 19. It is most comfortable for up to 15 people. The four additional places are mattresses on mezzanines reached by a ladder. The building is open all year round: underfloor heating runs on a heat pump, and there is a wood-burning stove in the living room. Bed linen, towels and cleaning are included."
   offer6: |
     On the ground floor, there are:
     1. Hallway.
@@ -78,9 +78,9 @@ en:
 pl:
   offer: Oferta
   offer2: Co mamy do zaoferowania?
-  offer3: Zobacz co przygotowaliśmy dla Ciebie podczas pobytu na Farmii.
+  offer3: "Całe siedlisko wynajmujemy na wyłączność, zawsze jednej grupie. Do dyspozycji jest cały główny budynek, a także stodoła i całe obejście. Gdy grupa jest większa, można dobrać jeden lub dwa apartamenty na poddaszu naszego domu, każdy dla maksymalnie czterech osób. Nie wynajmujemy pojedynczych pokoi, a cena budynku nie zależy od liczby osób. Przyjmujemy rezerwacje na minimum dwie doby."
   offer4: Główny budynek
-  offer5: "Nasz główny budynek to wyremontowany stary pruski chlew zbudowany z czerwonej cegły. Gościmy w nim komfortowo 19 osób."
+  offer5: "Nasz główny budynek to świeżo wyremontowany stary pruski chlew z czerwonej cegły. Ma siedem pokoi, każdy z własną łazienką z prysznicem, i 19 miejsc do spania. Najwygodniej śpi się w nim do 15 osób. Dodatkowe cztery miejsca to materace na antresolach, na które wchodzi się po drabince. Budynek jest całoroczny: ogrzewanie podłogowe zasila pompa ciepła, a w salonie stoi koza na drewno. Pościel, ręczniki i sprzątanie są w cenie."
   offer6: |
     Na parterze znajdują się:
     1. Przedpokój.
