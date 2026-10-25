@@ -2,3 +2,4 @@ Touche-3.1.0.zip
 _site
 vendor
 .bundle
+.DS_Store

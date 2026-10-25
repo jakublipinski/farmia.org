@@ -47,4 +47,8 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   `/pl/<slug>` i `/en/<slug>`.** Przełącznik języka w navbarze podmienia tylko prefiks
   `/pl/` ↔ `/en/`, więc slug musi być identyczny w obu wersjach. Linki w navbarze są
   względne (`href="offer"`), co działa dzięki permalinkom bez końcowego ukośnika.
+- **Gemfile.lock służy tylko lokalnemu buildowi.** GitHub Pages (tryb „Deploy from a branch”)
+  ignoruje Gemfile i Gemfile.lock i buduje stronę przypiętym zestawem gemów z github-pages 231.
+  Lockfile trzymamy zgodny z Ruby 3.4 z Homebrew; `bundle install` systemowym Rubym 2.6
+  cofa nokogiri do starej wersji i rozjeżdża lockfile.
 - **Zmiany wprowadzamy małymi krokami**, jedna rzecz na raz, z lokalnym buildem przed commitem.
