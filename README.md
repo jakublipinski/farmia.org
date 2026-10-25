@@ -6,12 +6,15 @@ oparta na motywie Bootstrap „Touche” 3.1.0 (Bootstrap 5.3), hostowana na Git
 ## Uruchomienie lokalne
 
 ```sh
-brew install ruby
-export PATH="/opt/homebrew/opt/ruby/bin:$PATH"   # Ruby 3.4 z Homebrew, nie systemowy 2.6
+brew install ruby@3.4
+export PATH="/opt/homebrew/opt/ruby@3.4/bin:$PATH"   # nie systemowy Ruby 2.6 ani Ruby 4 z `brew install ruby`
 bundle config set --local path 'vendor/bundle'
 bundle install
-bundle exec jekyll serve --livereload              # http://127.0.0.1:4000/pl/
+bundle exec jekyll serve --livereload                  # http://127.0.0.1:4000/pl/
 ```
+
+Gem `github-pages` (także najnowszy, 232) wymaga Ruby poniżej 4.0, bo zależy od commonmarker 0.23.
+Sam GitHub Pages buduje strony na Ruby 3.3, więc lokalnie trzymamy się wersjonowanej formuły `ruby@3.4`.
 
 Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany przez git).
 
@@ -49,6 +52,10 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   względne (`href="offer"`), co działa dzięki permalinkom bez końcowego ukośnika.
 - **Gemfile.lock służy tylko lokalnemu buildowi.** GitHub Pages (tryb „Deploy from a branch”)
   ignoruje Gemfile i Gemfile.lock i buduje stronę przypiętym zestawem gemów z github-pages 231.
-  Lockfile trzymamy zgodny z Ruby 3.4 z Homebrew; `bundle install` systemowym Rubym 2.6
-  cofa nokogiri do starej wersji i rozjeżdża lockfile.
+  Lockfile trzymamy zgodny z `ruby@3.4` z Homebrew; `bundle install` systemowym Rubym 2.6
+  cofa nokogiri do starej wersji i rozjeżdża lockfile, a na Ruby 4 w ogóle nie przechodzi.
+- **Strona główna ma własną kopię HTML sekcji Oferta.** Sekcja została skopiowana z
+  `_includes/offer.html` do `_includes/index.html` (bez nagłówka hero), a nie włączona przez
+  `include`, żeby można ją było rozwijać niezależnie od podstrony Oferta. Teksty nadal pochodzą
+  z `_data/offer.yml`, więc dublowana jest tylko struktura HTML.
 - **Zmiany wprowadzamy małymi krokami**, jedna rzecz na raz, z lokalnym buildem przed commitem.
