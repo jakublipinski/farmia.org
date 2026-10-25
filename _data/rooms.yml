@@ -1,0 +1,155 @@
+# Pokoje w głównym budynku: nazwy, położenie na mapce i media galerii.
+#
+# floor:    ground (mapka 17.svg) lub attic (mapka 18.svg)
+# number:   numer pokoju na mapce
+# hotspots: klikalne prostokąty na mapce, w procentach szerokości i wysokości obrazka
+#           (mapki mają viewBox 960x540; x,y,w,h = wartości z SVG podzielone przez 960 lub 540)
+# media:    kolejność w galerii; pierwszy element otwiera się po kliknięciu pokoju.
+#           Pliki leżą w assets/img/rooms/<key>/. Filmy: pionowe 9:16, H.264 mp4 bez dźwięku,
+#           poster = kadr jpg. Lightbox jest skonfigurowany pod filmy pionowe (patrz README).
+
+# Salon jest przed Białym celowo: prostokąt przedpokoju (1) zachodzi na mały fragment Białego (2),
+# a obszary późniejszych wpisów leżą wyżej i przechwytują kliknięcie.
+- key: salon
+  floor: ground
+  number: 4
+  name:
+    pl: Salon
+    en: Living room
+  hotspots:
+    - { x: 23.92, y: 10.40, w: 35.86, h: 80.91 }   # 4 jadalnia i salon
+    - { x: 59.78, y: 10.40, w: 32.83, h: 45.91 }   # 1 przedpokój
+    - { x: 59.78, y: 51.49, w: 14.01, h: 39.82 }   # 3 kuchnia
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+
+- key: white
+  floor: ground
+  number: 2
+  name:
+    pl: Biały (Rumianek)
+    en: White (Chamomile)
+  hotspots:
+    - { x: 73.79, y: 56.32, w: 18.82, h: 35.00 }
+    - { x: 81.92, y: 46.86, w: 10.70, h: 9.46 }
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: image, file: 1.jpg }
+
+- key: massage
+  floor: ground
+  number: 6
+  name:
+    pl: Pokój do masażu
+    en: Massage room
+  hotspots:
+    - { x: 7.39, y: 67.98, w: 16.54, h: 23.33 }
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+
+- key: sauna
+  floor: ground
+  number: 5
+  name:
+    pl: Sauna
+    en: Sauna
+  hotspots:
+    - { x: 7.39, y: 10.40, w: 16.54, h: 19.30 }
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+
+- key: yellow
+  floor: attic
+  number: 2
+  name:
+    pl: Żółty (Słonecznik)
+    en: Yellow (Sunflower)
+  hotspots:
+    - { x: 73.79, y: 57.68, w: 18.82, h: 32.79 }
+    - { x: 80.50, y: 50.46, w: 12.11, h: 7.22 }
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: video, file: v2.mp4, poster: v2.jpg }
+
+- key: orange
+  floor: attic
+  number: 1
+  name:
+    pl: Pomarańczowy (Nasturcja)
+    en: Orange (Nasturtium)
+  hotspots:
+    - { x: 73.79, y: 25.80, w: 18.82, h: 17.43 }
+    - { x: 77.83, y: 10.45, w: 14.78, h: 15.36 }
+    - { x: 80.50, y: 43.24, w: 12.11, h: 7.22 }
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+
+- key: red
+  floor: attic
+  number: 3
+  name:
+    pl: Czerwony (Mak)
+    en: Red (Poppy)
+  hotspots:
+    - { x: 49.15, y: 22.82, w: 18.45, h: 67.65 }
+    - { x: 49.15, y: 5.39, w: 18.45, h: 17.43 }   # taras
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+
+- key: green
+  floor: attic
+  number: 4
+  name:
+    pl: Zielony (Mięta)
+    en: Green (Mint)
+  hotspots:
+    - { x: 30.70, y: 22.82, w: 18.45, h: 52.29 }
+    - { x: 33.96, y: 75.12, w: 15.19, h: 15.36 }
+    - { x: 30.70, y: 5.39, w: 18.45, h: 17.43 }   # taras
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+
+- key: blue
+  floor: attic
+  number: 5
+  name:
+    pl: Niebieski (Chaber)
+    en: Blue (Cornflower)
+  hotspots:
+    - { x: 7.39, y: 10.45, w: 23.31, h: 34.67 }
+    - { x: 7.39, y: 45.12, w: 11.76, h: 5.34 }
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: video, file: v2.mp4, poster: v2.jpg }
+
+- key: purple
+  floor: attic
+  number: 6
+  name:
+    pl: Fioletowy (Bez)
+    en: Purple (Lilac)
+  hotspots:
+    - { x: 7.39, y: 55.80, w: 17.24, h: 34.67 }
+    - { x: 7.39, y: 50.46, w: 11.76, h: 5.34 }
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+
+# Apartamenty na poddaszu domu. Dom nie ma mapki, więc floor: house nigdzie się jeszcze nie
+# renderuje; sposób linkowania do ustalenia (sekcja „Apartamenty w domu” na stronie głównej).
+- key: sunrise
+  floor: house
+  name:
+    pl: Wschodni (Sunrise)
+    en: Sunrise (East)
+  hotspots: []
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }
+
+- key: sunset
+  floor: house
+  name:
+    pl: Zachodni (Sunset)
+    en: Sunset (West)
+  hotspots: []
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg }

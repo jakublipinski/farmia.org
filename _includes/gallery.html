@@ -34,7 +34,7 @@
 
   {% for img in gallery.imgs %}
     <div class="col-6 col-sm-6 col-md-4">
-      <a href="/assets/img/{{gallery.folder}}/{{img.fn}}.jpg" data-toggle="lightbox" data-caption="{{img.alt[page.lang]}}" data-gallery="{{gallery-folder}}-gallery" class="d-block mb-3">
+      <a href="/assets/img/{{gallery.folder}}/{{img.fn}}.jpg" class="glightbox d-block mb-3" data-gallery="{{gallery.folder}}" data-title="{{img.alt[page.lang]}}">
         <img src="/assets/img/{{gallery.folder}}/{{img.fn}}.jpg" class="img-fluid" alt="{{img.alt[page.lang]}}">
       </a>
     </div>

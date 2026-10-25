@@ -1,0 +1,19 @@
+/* Własne poprawki stylów. Trzymamy je minimalne, patrz README („Decyzje techniczne”). */
+
+/* GLightbox centruje media tylko w slajdach z podpisem (.desc-bottom). Nasze galerie są bez
+   podpisów, więc film o ograniczonej szerokości (data-width) siedziałby przy lewej krawędzi. */
+.glightbox-container .gslide-video {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Lewa część menu to kotwice do sekcji strony głównej (#offer, #pricing, #reservation).
+   Przyklejony navbar zasłaniałby początek sekcji, więc cel przewijania dostaje górny margines. */
+html {
+  scroll-behavior: smooth;
+}
+#offer,
+#pricing,
+#reservation {
+  scroll-margin-top: 6rem;
+}

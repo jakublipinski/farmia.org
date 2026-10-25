@@ -1,0 +1,29 @@
+{%- comment -%}
+Mapka piętra głównego budynku z klikalnymi pokojami.
+Parametry: floor (ground | attic), img (ścieżka do SVG), alt.
+Pokoje, współrzędne i media pochodzą z _data/rooms.yml.
+Pierwszy prostokąt pokoju jest elementem galerii GLightbox (otwiera pierwsze medium); kolejne
+prostokąty przekazują kliknięcie do niego (obsługa w _layouts/default.html). Pozostałe media
+to ukryte linki w tej samej grupie. Bez podpisów, żeby zdjęcia zajmowały cały ekran.
+{%- endcomment -%}
+{% assign rooms = site.data.rooms | where: "floor", include.floor %}
+<div class="position-relative">
+  <img class="media-decoration-img img-fluid d-block w-100" src="{{ include.img }}" alt="{{ include.alt }}" />
+  {% for room in rooms %}
+  {% assign name = room.name[page.lang] %}
+  {% assign dir = "/assets/img/rooms/" | append: room.key %}
+  {% assign first = room.media | first %}
+  {% for h in room.hotspots %}
+  {% if forloop.first %}
+  <a id="room-{{ room.key }}-open" class="glightbox position-absolute" style="left: {{ h.x }}%; top: {{ h.y }}%; width: {{ h.w }}%; height: {{ h.h }}%;" href="{{ dir }}/{{ first.file }}" data-gallery="room-{{ room.key }}"{% if first.type == "video" %} data-type="video"{% endif %} aria-label="{{ name }}"></a>
+  {% else %}
+  <a class="position-absolute" style="left: {{ h.x }}%; top: {{ h.y }}%; width: {{ h.w }}%; height: {{ h.h }}%;" href="#" data-room-open="room-{{ room.key }}-open" aria-label="{{ name }}"></a>
+  {% endif %}
+  {% endfor %}
+  {% for m in room.media %}
+  {% unless forloop.first %}
+  <a class="glightbox d-none" href="{{ dir }}/{{ m.file }}" data-gallery="room-{{ room.key }}"{% if m.type == "video" %} data-type="video"{% endif %} aria-hidden="true" tabindex="-1"></a>
+  {% endunless %}
+  {% endfor %}
+  {% endfor %}
+</div>

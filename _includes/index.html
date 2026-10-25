@@ -128,7 +128,7 @@
       <!-- OFFER (copied from offer.html, without the hero header) -->
       {% assign p = site.data.offer %}
       {% assign c = site.data.offer[page.lang] %}
-      <article class="pt-8 pt-md-9">
+      <article class="pt-8 pt-md-9" id="offer">
         <div class="container">
           <div class="row justify-content-center">
               <div class="col-12 col-md-8 col-lg-8 text-center">
@@ -155,7 +155,7 @@
           </div>
           <div class="row justify-content-center">
               <div class="col-12 col-md-10 col-lg-6">
-                  <img class="media-decoration-img img-fluid" src="/assets/img/17.svg" alt="..." />
+                  {% include room_map.html floor="ground" img="/assets/img/17.svg" alt=c.map_ground %}
               </div>
               <div class="col-12 col-md-10 col-lg-6">
                   <!-- Text -->
@@ -166,7 +166,7 @@
 
 
               <div class="col-12 col-md-10 col-lg-6">
-                <img class="media-decoration-img img-fluid" src="/assets/img/18.svg" alt="..." />
+                {% include room_map.html floor="attic" img="/assets/img/18.svg" alt=c.map_attic %}
               </div>
               <div class="col-12 col-md-10 col-lg-6">
                   <!-- Text -->
@@ -331,7 +331,7 @@
             </div>
           </div>
 
-          <div class="row justify-content-center">
+          <div class="row justify-content-center" id="pricing">
             <div class="col-12 col-md-8 col-lg-6 text-center">
               <h3  class="mb-2">{{c.offer17}}</h3>
               <p class="mb-6">{{c.offer18}}</p>

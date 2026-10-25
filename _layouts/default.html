@@ -23,6 +23,12 @@
     
     <!-- Theme CSS -->
     <link rel="stylesheet" href="/assets/css/theme.bundle.css" />
+
+    <!-- GLightbox: galerie zdjęć i filmów (strona Zdjęcia, mapki pokoi) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css" />
+
+    <!-- Własne poprawki stylów -->
+    <link rel="stylesheet" href="/assets/css/custom.css" />
     
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.gstatic.com" />
@@ -124,19 +130,16 @@
     
         <!-- Navbar collapse -->
         <div class="collapse navbar-collapse" id="navbarCollapse">
-          <!-- Navbar nav -->
+          <!-- Navbar nav (lewa strona): kotwice do sekcji strony głównej, działają też z podstron -->
           <ul class="navbar-nav" style="align-items:center">
             <li class="nav-item">
-              <a class="nav-link " href="meetings">{{t.meetings}}</a>
+              <a class="nav-link" href="/{{ page.lang }}/#offer">{{t.offer}}</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link " href="workshops">{{t.workshops}}</a>
+              <a class="nav-link" href="/{{ page.lang }}/#pricing">{{t.pricing}}</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link " href="workation">{{t.workation}}</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link " href="offer">{{t.offer}}</a>
+              <a class="nav-link" href="/{{ page.lang }}/#reservation">{{t.book}}</a>
             </li>
           </ul>
     
@@ -249,10 +252,51 @@
     <!-- Theme JS -->
     <script src="/assets/js/theme.bundle.js"></script>
 
-    <!-- bootstrap and Lightbox for Gallery-->
+    <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-    <!--script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.8.3/dist/index.bundle.min.js"></script-->
-    <script src="/assets/js/lightbox.js"></script>
+
+    <!-- GLightbox: galerie zdjęć i filmów -->
+    <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
+    <script>
+      GLightbox({
+        selector: '.glightbox',
+        loop: true,
+        autoplayVideos: true,
+        // Filmy pokoi są pionowe (9:16). GLightbox przy każdym resize nadpisuje szerokość slajdu
+        // wartością videosWidth i liczy wysokość z plyr.config.ratio, więc oba ustawiamy globalnie:
+        // 50vh szerokości daje 89vh wysokości, czyli cały kadr mieści się w oknie.
+        videosWidth: '50vh',
+        plyr: {
+          css: 'https://cdn.plyr.io/3.7.8/plyr.css',
+          js: 'https://cdn.plyr.io/3.7.8/plyr.polyfilled.js',
+          config: {
+            ratio: '9:16',
+            // Skróty Plyr wyłączone, żeby strzałki przełączały slajdy, a nie przewijały film.
+            keyboard: { focused: false, global: false },
+            // Filmy są bez dźwięku, więc bez regulacji głośności.
+            controls: ['play-large', 'play', 'progress', 'current-time', 'fullscreen'],
+            hideControls: true
+          }
+        }
+      });
+      // Przezroczyste obszary pokoi na mapkach przekazują kliknięcie do przycisku galerii pokoju.
+      document.querySelectorAll('[data-room-open]').forEach(function (area) {
+        area.addEventListener('click', function (e) {
+          e.preventDefault();
+          var button = document.getElementById(area.getAttribute('data-room-open'));
+          if (button) button.click();
+        });
+      });
+      // Na telefonie zamykamy rozwinięte menu po kliknięciu linku, bo kotwice nie przeładowują strony.
+      var navCollapse = document.getElementById('navbarCollapse');
+      if (navCollapse) {
+        navCollapse.querySelectorAll('.nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            if (navCollapse.classList.contains('show')) bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
+          });
+        });
+      }
+    </script>
 
     <!--botpoison-->
     <script src="https://unpkg.com/@botpoison/browser" async></script>
