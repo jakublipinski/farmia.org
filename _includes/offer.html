@@ -42,7 +42,7 @@
     </div>
     <div class="row justify-content-center">
         <div class="col-12 col-md-10 col-lg-6">
-            <img class="media-decoration-img img-fluid" src="/assets/img/17.svg" alt="..." />
+            {% include room_map.html floor="ground" img="/assets/img/17.svg" alt=c.map_ground %}
         </div>
         <div class="col-12 col-md-10 col-lg-6">
             <!-- Text -->
@@ -53,7 +53,7 @@
 
 
         <div class="col-12 col-md-10 col-lg-6">
-          <img class="media-decoration-img img-fluid" src="/assets/img/18.svg" alt="..." />
+          {% include room_map.html floor="attic" img="/assets/img/18.svg" alt=c.map_attic %}
         </div>
         <div class="col-12 col-md-10 col-lg-6">
             <!-- Text -->

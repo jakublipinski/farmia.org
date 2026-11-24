@@ -98,3 +98,8 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   Dzięki temu napis jest na środku strony niezależnie od długości etykiet i języka. Wcześniej
   centrował się w wolnym miejscu między menu, a korygowały to twarde spacje w linku.
 - **Zmiany wprowadzamy małymi krokami**, jedna rzecz na raz, z lokalnym buildem przed commitem.
+- **Nazwy pomieszczeń w listach pokoi są linkami do galerii.** W tekstach `_data/offer.yml` link ma
+  postać `[Pokój Biały (Rumianek)](#){: .text-reset data-room-open="room-white-open"}` (składnia
+  atrybutów kramdown); kliknięcie przekazuje ten sam skrypt co obszary na mapce. Styl: szary tekst
+  jak reszta listy plus podkreślenie (`text-reset`), bez pomarańczowego koloru linków motywu.
+  Podstrona Oferta używa tych samych klikalnych mapek, żeby linki miały tam cel.
