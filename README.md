@@ -86,8 +86,12 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
 - **Lewa część menu to kotwice do sekcji strony głównej**: Oferta (`#offer`), Cennik (`#pricing`),
   Rezerwuj (`#reservation`). Linki mają postać `/<lang>/#kotwica`, więc działają też z podstron.
   Identyfikatory siedzą w `_includes/index.html` (oferta, cennik) i `_includes/contact_form.html`
-  (formularz). Podstrony Spotkania, Warsztaty i Pracowakacje nie są już w menu; prowadzą do nich
-  karty „Wybierz swoją Farmię” na stronie głównej. Na telefonie rozwinięte menu zamyka się po
+  (formularz). Podstrony Spotkania, Warsztaty i Pracowakacje oraz sekcja „Wybierz swoją Farmię”
+  zostały usunięte; stare adresy (`/<lang>/meetings`, `workshops`, `workation`) przekierowują na
+  stronę główną w tym samym języku przez `redirect_from` w `pl/index.html` i `en/index.html`.
+  GitHub Pages nie potrafi zwrócić HTTP 301, więc jekyll-redirect-from generuje stronę z
+  `meta refresh`, `rel=canonical` i `noindex`, którą wyszukiwarki traktują jak trwałe
+  przekierowanie. Na telefonie rozwinięte menu zamyka się po
   kliknięciu linku (skrypt w layoucie), bo kotwica nie przeładowuje strony.
 - **Napis „Farmia” w menu na desktopie jest pozycjonowany absolutnie** na środku kontenera
   (`position-absolute top-50 start-50 translate-middle`), a menu po bokach rozpycha `ms-lg-auto`.
