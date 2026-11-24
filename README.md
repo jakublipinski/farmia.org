@@ -89,4 +89,8 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   (formularz). Podstrony Spotkania, Warsztaty i Pracowakacje nie są już w menu; prowadzą do nich
   karty „Wybierz swoją Farmię” na stronie głównej. Na telefonie rozwinięte menu zamyka się po
   kliknięciu linku (skrypt w layoucie), bo kotwica nie przeładowuje strony.
+- **Napis „Farmia” w menu na desktopie jest pozycjonowany absolutnie** na środku kontenera
+  (`position-absolute top-50 start-50 translate-middle`), a menu po bokach rozpycha `ms-lg-auto`.
+  Dzięki temu napis jest na środku strony niezależnie od długości etykiet i języka. Wcześniej
+  centrował się w wolnym miejscu między menu, a korygowały to twarde spacje w linku.
 - **Zmiany wprowadzamy małymi krokami**, jedna rzecz na raz, z lokalnym buildem przed commitem.

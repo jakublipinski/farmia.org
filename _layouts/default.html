@@ -111,7 +111,7 @@
   <body>
     <!-- NAVBAR -->
     <nav class="navbar navbar-dark navbar-expand-lg navbar-togglable fixed-top">
-      <div class="container">
+      <div class="container position-relative">
         <!-- Navbar brand (mobile) -->
         <a class="navbar-brand d-lg-none" href="/{{ page.lang }}/">Farmia</a>
     
@@ -143,11 +143,12 @@
             </li>
           </ul>
     
-          <!-- Navbar brand -->
-          <a class="navbar-brand d-none d-lg-flex mx-lg-auto" href="/{{page.lang}}/">Farmia&nbsp;&nbsp;{% if page.lang=="pl" %}&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{%endif%}</a>
+          <!-- Navbar brand (desktop): pozycjonowany absolutnie na środku kontenera,
+               niezależnie od szerokości menu po bokach -->
+          <a class="navbar-brand d-none d-lg-flex position-absolute top-50 start-50 translate-middle me-0" href="/{{page.lang}}/">Farmia</a>
     
-          <!-- Navbar nav -->
-          <ul class="navbar-nav" style="align-items:center">
+          <!-- Navbar nav (prawa strona), dosunięte do prawej -->
+          <ul class="navbar-nav ms-lg-auto" style="align-items:center">
             <li class="nav-item">
               <a class="nav-link " href="gallery">{{t.gallery}}</a>
             </li>
