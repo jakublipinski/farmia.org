@@ -51,15 +51,15 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
 - **Nowa strona = para plików `pl/<slug>.html` i `en/<slug>.html` z permalinkami
   `/pl/<slug>` i `/en/<slug>`.** Przełącznik języka w navbarze podmienia tylko prefiks
   `/pl/` ↔ `/en/`, więc slug musi być identyczny w obu wersjach. Linki w navbarze są
-  względne (`href="offer"`), co działa dzięki permalinkom bez końcowego ukośnika.
+  względne (`href="gallery"`), co działa dzięki permalinkom bez końcowego ukośnika.
 - **Gemfile.lock służy tylko lokalnemu buildowi.** GitHub Pages (tryb „Deploy from a branch”)
   ignoruje Gemfile i Gemfile.lock i buduje stronę przypiętym zestawem gemów z github-pages 231.
   Lockfile trzymamy zgodny z `ruby@3.4` z Homebrew; `bundle install` systemowym Rubym 2.6
   cofa nokogiri do starej wersji i rozjeżdża lockfile, a na Ruby 4 w ogóle nie przechodzi.
-- **Strona główna ma własną kopię HTML sekcji Oferta.** Sekcja została skopiowana z
-  `_includes/offer.html` do `_includes/index.html` (bez nagłówka hero), a nie włączona przez
-  `include`, żeby można ją było rozwijać niezależnie od podstrony Oferta. Teksty nadal pochodzą
-  z `_data/offer.yml`, więc dublowana jest tylko struktura HTML.
+- **Oferta jest sekcją strony głównej, nie osobną podstroną.** HTML sekcji jest w
+  `_includes/index.html`, teksty i ceny w `_data/offer.yml` (osobny plik, żeby nie mieszać ich
+  z tekstami menu i powitania w `index.yml`). Pliki `pl/offer.html` i `en/offer.html` zostały
+  tylko jako przekierowania (`redirect_to`) ze starych adresów na `/pl/#offer` i `/en/#offer`.
 - **Pokoje nazywamy kolorem, z kwiatem w nawiasie**, np. „Biały (Rumianek)”, bo tak mówią o nich
   goście i gospodarze. Katalogi z mediami pokoi mają angielskie nazwy kolorów:
   `assets/img/rooms/<white|orange|yellow|red|green|blue|purple>/`. Mapowanie: white = Rumianek
