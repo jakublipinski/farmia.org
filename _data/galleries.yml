@@ -1,13 +1,33 @@
 -   title: 
-      pl: Pokoje w głównym budynku
-      en: The rooms in the main building
+      pl: Stodoła
+      en: The Barn
     desc: 
-      pl: Przedstawiamy zdjęcia pokoi w naszym głównym budynku. Każdy pokój dysponuje łazienką z prysznicem.
-      en: Take a look at the rooms located in our main building. Each room has a bathroom with a shower.
-    folder: rooms
+      pl: Faktura drewna, rozproszone światło, chłód dający otuchę - stodoła to najlepsze miejsce na rozmowę, wspólną kolację lub tańce.
+      en: The texture of the wood, the diffused light, the comforting coolness - the barn is the best place for a conversation, a shared dinner or dancing.
+    folder: barn
     imgs:
+    - fn: 5
     - fn: 1
     - fn: 2
+    - fn: 3
+    - fn: 4
+    - fn: 6
+    - fn: 7
+    - fn: 8
+    - fn: 9
+    - fn: 10
+    - fn: 11
+    - fn: 12            
+    - fn: 13
+-   title: 
+      pl: Obejście
+      en: The Farmyard
+    desc: 
+      pl: 
+      en: 
+    folder: farmyard
+    imgs:
+    - fn: 1
     - fn: 3
     - fn: 4
     - fn: 5
@@ -23,23 +43,9 @@
     - fn: 15
     - fn: 16
     - fn: 17
--   title: 
-      pl: Przestrzeń wspólna w głównym budynku
-      en: Common space in our main building
-    desc: 
-      pl: Przestrzeń wspólna na parterze głównego budynku
-      en: Common space on the ground floor of our main building
-    folder: common
-    imgs:
-    - fn: 1
-    - fn: 2
-    - fn: 4        
-    - fn: 5
-    - fn: 6   
-    - fn: 3
-    - fn: 7
-    - fn: 8
-    - fn: 9    
+    - fn: 18
+    - fn: 19
+    - fn: 20
 -   title: 
       pl: Jak gotujemy
       en: Our food
@@ -71,77 +77,6 @@
     - fn: 21
     - fn: 22
     - fn: 23    
--   title: 
-      pl: SPA z sauną
-      en: SPA and sauna
-    desc: 
-      pl: 
-      en: 
-    folder: spa
-    imgs:
-    - fn: 1
-    - fn: 2
-    - fn: 3
-    - fn: 4
-    - fn: 5
-    - fn: 6
--   title: 
-      pl: Stodoła
-      en: The Barn
-    desc: 
-      pl: Faktura drewna, rozproszone światło, chłód dający otuchę - stodoła to najlepsze miejsce na rozmowę, wspólną kolację lub tańce.
-      en: The texture of the wood, the diffused light, the comforting coolness - the barn is the best place for a conversation, a shared dinner or dancing.
-    folder: barn
-    imgs:
-    - fn: 5
-    - fn: 1
-    - fn: 2
-    - fn: 3
-    - fn: 4
-    - fn: 6
-    - fn: 7
-    - fn: 8
-    - fn: 9
-    - fn: 10
-    - fn: 11
-    - fn: 12            
--   title: 
-      pl: Obejście
-      en: The Farmyard
-    desc: 
-      pl: 
-      en: 
-    folder: farmyard
-    imgs:
-    - fn: 1
-    - fn: 3
-    - fn: 4
-    - fn: 5
-    - fn: 6
-    - fn: 7
-    - fn: 8
-    - fn: 9
-    - fn: 10
-    - fn: 11
-    - fn: 12
-    - fn: 13
-    - fn: 14
-    - fn: 15
-    - fn: 16
-    - fn: 17
-    - fn: 18
--   title: 
-      pl: Apartamenty w domu
-      en: Appartments at the house
-    desc: 
-      pl: 
-      en: 
-    folder: apts
-    imgs:
-    - fn: 1
-    - fn: 2
-    - fn: 3
-    - fn: 4
 -   title: 
       pl: Remont 2021-2024
       en: Renovation 2021-2024

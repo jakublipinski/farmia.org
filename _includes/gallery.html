@@ -15,18 +15,68 @@
 </header>
 
 
+{%- comment -%}
+Pomieszczenia głównego budynku i apartamenty w domu: te same dane i te same galerie co na
+mapkach (_data/rooms.yml). Medium z polem dir jest pożyczone z innego pokoju (wspólny film),
+więc tutaj je pomijamy, żeby nie powtarzać go trzy razy na jednej stronie.
+{%- endcomment -%}
+{% assign floors = "ground,attic,house" | split: "," %}
+{% for floor in floors %}
+{% assign rooms = site.data.rooms | where: "floor", floor %}
+{% unless floor == "house" %}{% assign rooms = rooms | sort: "number" %}{% endunless %}
+<section class="py-5 py-md-7">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6 text-center">
+        <h2 class="mb-6 gallery-anchor" id="{% if floor == "ground" %}rooms{% elsif floor == "house" %}apts{% else %}{{ floor }}{% endif %}">{{ c[floor] }}</h2>
+      </div>
+    </div>
+    {% if floor == "ground" %}
+    <!-- Szerokie zdjęcie głównego budynku na otwarcie sekcji, jak zdjęcia w sekcji Oferta -->
+    <figure class="mb-4 text-center">
+      <img class="img-fluid" src="/assets/img/main_building.jpg" alt="{{ c.main_building_alt }}" />
+    </figure>
+    {% endif %}
+    {% if floor == "attic" %}
+    <figure class="mb-4 text-center">
+      <img class="img-fluid" src="/assets/img/main_building_winter.jpg" alt="{{ c.main_building_winter_alt }}" />
+    </figure>
+    {% endif %}
+    {% for room in rooms %}
+    <h3 class="h4 text-center mt-6 mb-4 gallery-anchor" id="{{ room.key }}">{{ room.name[page.lang] }}</h3>
+    <div class="row gx-3" data-isotope>
+      {% for m in room.media %}
+      {% unless m.dir %}
+      <div class="col-6 col-sm-6 col-md-4">
+        <a href="/assets/img/rooms/{{ room.key }}/{{ m.file }}" class="glightbox d-block mb-3{% if m.type == "video" %} position-relative{% endif %}" data-gallery="room-{{ room.key }}"{% if m.type == "video" %} data-type="video"{% endif %}>
+          <img src="/assets/img/rooms/{{ room.key }}/{% if m.type == "video" %}{{ m.poster }}{% else %}{{ m.file }}{% endif %}" class="img-fluid{% if m.type == "video" %} w-100{% endif %}" alt="{{ room.name[page.lang] }}">
+          {% if m.type == "video" %}
+          <!-- Znak „play” na kafelku filmu: półprzezroczyste koło z trójkątem, wyśrodkowane klasami Bootstrapa -->
+          <svg class="position-absolute top-50 start-50 translate-middle" width="72" height="72" viewBox="0 0 72 72" aria-hidden="true">
+            <circle cx="36" cy="36" r="34" fill="#000" fill-opacity=".35" stroke="#fff" stroke-width="2.5"/>
+            <path d="M29 23 L52 36 L29 49 Z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+          </svg>
+          {% endif %}
+        </a>
+      </div>
+      {% endunless %}
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+
 {% for gallery in site.data.galleries %}
 <section class="py-5 py-md-7">
   <div class="container">
     <div class="row justify-content-center">
       <div class="col-12 col-md-8 col-lg-6 text-center">
-        <a name="{{gallery.folder}}">
-          <!-- Heading -->
-          <h2 class="mb-2">{{gallery.title[page.lang]}}</h2>
+        <!-- Heading -->
+        <h2 class="mb-2 gallery-anchor" id="{{gallery.folder}}">{{gallery.title[page.lang]}}</h2>
 
-          <!-- Subheading -->
-          <p class="mb-6">{{gallery.desc[page.lang]}}</p>
-        </a>
+        <!-- Subheading -->
+        <p class="mb-6">{{gallery.desc[page.lang]}}</p>
       </div>
     </div>
 

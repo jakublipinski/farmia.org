@@ -8,12 +8,14 @@
 }
 
 /* Lewa część menu to kotwice do sekcji strony głównej (#offer, #pricing, #reservation).
-   Przyklejony navbar zasłaniałby początek sekcji, więc cel przewijania dostaje górny margines. */
+   Przyklejony navbar zasłaniałby początek sekcji, więc cel przewijania dostaje górny margines.
+   .gallery-anchor to nagłówki sekcji i pomieszczeń na stronie Zdjęcia (cele linków z indeksu). */
 html {
   scroll-behavior: smooth;
 }
 #offer,
 #pricing,
-#reservation {
+#reservation,
+.gallery-anchor {
   scroll-margin-top: 6rem;
 }

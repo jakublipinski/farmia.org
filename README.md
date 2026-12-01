@@ -31,7 +31,8 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   Ceny są w `_data/offer.yml` w PLN; wersja EN przelicza je na EUR kursem `eurpln`
   (`_includes/price.html`).
 - `assets/css`, `assets/js` – gotowe bundle motywu (bez źródeł SCSS). `assets/img` – zdjęcia,
-  galerie w podkatalogach (`rooms`, `barn`, `food`, …) opisanych w `_data/galleries.yml`.
+  galerie w podkatalogach (`barn`, `food`, …) opisanych w `_data/galleries.yml`, media pokoi w
+  `rooms/<key>/` opisane w `_data/rooms.yml`.
 - `index.html` – `/` przekierowuje na https://r.farmia.org/, który odsyła na `/pl/`.
   Ten sam serwis dostarcza kalendarz rezerwacji (`https://r.farmia.org/cal`) do FullCalendar
   w zakładce Oferta.
@@ -63,14 +64,18 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   goście i gospodarze. Katalogi z mediami pokoi mają angielskie nazwy kolorów:
   `assets/img/rooms/<white|orange|yellow|red|green|blue|purple>/`. Mapowanie: white = Rumianek
   (parter), orange = Nasturcja, yellow = Słonecznik, red = Mak, green = Mięta, blue = Chaber,
-  purple = Bez. Pomieszczenia wspólne parteru: salon (jadalnia, salon, przedpokój, kuchnia),
-  sauna, massage. Apartamenty na poddaszu domu: sunrise = Wschodni, sunset = Zachodni.
+  purple = Bez. Pomieszczenia wspólne parteru: hallway (przedpokój), kitchen, salon (jadalnia i
+  salon), sauna, massage. Przedpokój, kuchnia i salon to trzy osobne galerie, ale film z salonu
+  przechodzi przez wszystkie trzy, więc każda zaczyna się od niego: medium w `_data/rooms.yml` może
+  mieć pole `dir` wskazujące katalog innego pokoju, dzięki czemu plik nie jest kopiowany. Apartamenty na poddaszu domu: sunrise = Wschodni, sunset = Zachodni.
   Zdjęcia i filmy pokoju leżą razem w jego katalogu; filmy trafiają do gita już
   skompresowane (H.264, 30 kl./s, bez ścieżki dźwiękowej, bez metadanych), bo każda wersja
   zostaje w historii. Uwaga na slow motion z DJI: plik 24 kl./s o podejrzanie długim czasie to
   zwykle nagranie 60 kl./s odtwarzane w 24 (2,5× wolniej); sprawdzamy to porównując średnią
   różnicę między kolejnymi klatkami z normalnym filmem i przyspieszamy przy kodowaniu
-  (`setpts=PTS/2.5`).
+  (`setpts=PTS/2.5`). Zdjęcia: JPEG, dłuższy bok 1922 px, jakość 82, progresywny, bez EXIF,
+  nazwy `1.jpg`, `2.jpg`…; oryginały (HEIC, RAW) nie trafiają do repozytorium: po przetworzeniu
+  usuwamy je (kopie źródłowe ma właściciel poza projektem).
 - **Galerie obsługuje GLightbox** (CDN, przypięta wersja 3.3.0) zamiast bs5-lightbox, bo potrafi
   mieszać zdjęcia i filmy MP4 w jednej galerii. Filmy odtwarza przez Plyr 3.7.8 z cdn.plyr.io.
   Element galerii to `<a class="glightbox" data-gallery="…">`, bez `data-title`, bo galerie są
@@ -97,6 +102,15 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   (`position-absolute top-50 start-50 translate-middle`), a menu po bokach rozpycha `ms-lg-auto`.
   Dzięki temu napis jest na środku strony niezależnie od długości etykiet i języka. Wcześniej
   centrował się w wolnym miejscu między menu, a korygowały to twarde spacje w linku.
+- **Strona Zdjęcia pokazuje pomieszczenia z `_data/rooms.yml`**, w sekcjach: parter i poddasze
+  głównego budynku (pokoje w kolejności numerów z mapki) oraz apartamenty w domu (`floor: house`).
+  To te same dane i te same galerie co na mapkach, więc zdjęcie dodaje się raz. Medium z polem `dir`
+  (pożyczony film) jest tam pomijane, żeby film z salonu nie powtarzał się trzy razy. Dawne sekcje
+  „Pokoje”, „Przestrzeń wspólna”, „SPA” i „Apartamenty” zniknęły, a ich zdjęcia trafiły do katalogów
+  pokoi. Pozostałe sekcje (stodoła, obejście, jedzenie, remont, historia) nadal opisuje
+  `_data/galleries.yml`. Kotwice: `#rooms`, `#attic`, `#apts` oraz klucz pokoju, np. `#sauna`.
+  Kafelek filmu ma znak „play”
+  (inline SVG pozycjonowany klasami Bootstrapa); na mapkach znaku nie ma.
 - **Zmiany wprowadzamy małymi krokami**, jedna rzecz na raz, z lokalnym buildem przed commitem.
 - **Nazwy pomieszczeń w listach pokoi są linkami do galerii.** W tekstach `_data/offer.yml` link ma
   postać `[Pokój Biały (Rumianek)](#){: .text-reset data-room-open="room-white-open"}` (składnia

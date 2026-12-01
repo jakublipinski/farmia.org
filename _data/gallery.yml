@@ -1,4 +1,14 @@
 pl:
   gallery: Zdjęcia
+  ground: Główny budynek – parter
+  attic: Główny budynek – poddasze
+  house: Apartamenty w domu
+  main_building_alt: Główny budynek Farmii od strony stawu
+  main_building_winter_alt: Główny budynek Farmii zimą, od strony podwórza
 en:
   gallery: Photo Gallery
+  ground: Main building – ground floor
+  attic: Main building – attic
+  house: Apartments in the house
+  main_building_alt: Farmia's main building seen from the pond
+  main_building_winter_alt: Farmia's main building in winter, seen from the yard

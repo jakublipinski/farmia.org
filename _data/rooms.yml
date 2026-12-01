@@ -5,36 +5,78 @@
 # hotspots: klikalne prostokąty na mapce, w procentach szerokości i wysokości obrazka
 #           (mapki mają viewBox 960x540; x,y,w,h = wartości z SVG podzielone przez 960 lub 540)
 # media:    kolejność w galerii; pierwszy element otwiera się po kliknięciu pokoju.
-#           Pliki leżą w assets/img/rooms/<key>/. Filmy: pionowe 9:16, H.264 mp4 bez dźwięku,
+#           Pliki leżą w assets/img/rooms/<key>/ (albo w katalogu z pola dir). Filmy: pionowe 9:16, H.264 mp4 bez dźwięku,
 #           poster = kadr jpg. Lightbox jest skonfigurowany pod filmy pionowe (patrz README).
 
-# Salon jest przed Białym celowo: prostokąt przedpokoju (1) zachodzi na mały fragment Białego (2),
-# a obszary późniejszych wpisów leżą wyżej i przechwytują kliknięcie.
+# Przedpokój, kuchnia i salon to trzy osobne galerie. Film z salonu przechodzi przez wszystkie
+# trzy pomieszczenia, więc jest pierwszym elementem każdej z nich (dir: salon wskazuje katalog
+# pliku, gdy jest inny niż katalog pokoju). Te wpisy są przed Białym celowo: prostokąt
+# przedpokoju (1) zachodzi na mały fragment Białego (2), a obszary późniejszych wpisów leżą
+# wyżej i przechwytują kliknięcie.
+- key: hallway
+  floor: ground
+  number: 1
+  name:
+    pl: Przedpokój
+    en: Hallway
+  hotspots:
+    - { x: 59.78, y: 10.40, w: 32.83, h: 45.91 }
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg, dir: salon }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+
+- key: kitchen
+  floor: ground
+  number: 3
+  name:
+    pl: Kuchnia
+    en: Kitchen
+  hotspots:
+    - { x: 59.78, y: 51.49, w: 14.01, h: 39.82 }
+  media:
+    - { type: video, file: v1.mp4, poster: v1.jpg, dir: salon }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
+    - { type: image, file: 4.jpg }
+    - { type: image, file: 5.jpg }
+
 - key: salon
   floor: ground
   number: 4
   name:
-    pl: Salon
-    en: Living room
+    pl: Jadalnia i salon
+    en: Dining room and living room
   hotspots:
-    - { x: 23.92, y: 10.40, w: 35.86, h: 80.91 }   # 4 jadalnia i salon
-    - { x: 59.78, y: 10.40, w: 32.83, h: 45.91 }   # 1 przedpokój
-    - { x: 59.78, y: 51.49, w: 14.01, h: 39.82 }   # 3 kuchnia
+    - { x: 23.92, y: 10.40, w: 35.86, h: 80.91 }
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
+    - { type: image, file: 4.jpg }
+    - { type: image, file: 5.jpg }
+    - { type: image, file: 6.jpg }
+    - { type: image, file: 7.jpg }
+    - { type: image, file: 8.jpg }
+    - { type: image, file: 9.jpg }
 
 - key: white
   floor: ground
   number: 2
   name:
-    pl: Biały (Rumianek)
-    en: White (Chamomile)
+    pl: Pokój Biały (Rumianek)
+    en: White Room (Chamomile)
   hotspots:
     - { x: 73.79, y: 56.32, w: 18.82, h: 35.00 }
     - { x: 81.92, y: 46.86, w: 10.70, h: 9.46 }
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
     - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
+    - { type: image, file: 4.jpg }
 
 - key: massage
   floor: ground
@@ -46,6 +88,10 @@
     - { x: 7.39, y: 67.98, w: 16.54, h: 23.33 }
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
+    - { type: image, file: 4.jpg }
 
 - key: sauna
   floor: ground
@@ -57,82 +103,110 @@
     - { x: 7.39, y: 10.40, w: 16.54, h: 19.30 }
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 4.jpg }
+    - { type: image, file: 5.jpg }
 
 - key: yellow
   floor: attic
   number: 2
   name:
-    pl: Żółty (Słonecznik)
-    en: Yellow (Sunflower)
+    pl: Pokój Żółty (Słonecznik)
+    en: Yellow Room (Sunflower)
   hotspots:
     - { x: 73.79, y: 57.68, w: 18.82, h: 32.79 }
     - { x: 80.50, y: 50.46, w: 12.11, h: 7.22 }
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
     - { type: video, file: v2.mp4, poster: v2.jpg }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
+    - { type: image, file: 4.jpg }
 
 - key: orange
   floor: attic
   number: 1
   name:
-    pl: Pomarańczowy (Nasturcja)
-    en: Orange (Nasturtium)
+    pl: Pokój Pomarańczowy (Nasturcja)
+    en: Orange Room (Nasturtium)
   hotspots:
     - { x: 73.79, y: 25.80, w: 18.82, h: 17.43 }
     - { x: 77.83, y: 10.45, w: 14.78, h: 15.36 }
     - { x: 80.50, y: 43.24, w: 12.11, h: 7.22 }
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
 
 - key: red
   floor: attic
   number: 3
   name:
-    pl: Czerwony (Mak)
-    en: Red (Poppy)
+    pl: Pokój Czerwony (Mak)
+    en: Red Room (Poppy)
   hotspots:
     - { x: 49.15, y: 22.82, w: 18.45, h: 67.65 }
     - { x: 49.15, y: 5.39, w: 18.45, h: 17.43 }   # taras
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
+    - { type: image, file: 5.jpg }
+    - { type: image, file: 6.jpg }
 
 - key: green
   floor: attic
   number: 4
   name:
-    pl: Zielony (Mięta)
-    en: Green (Mint)
+    pl: Pokój Zielony (Mięta)
+    en: Green Room (Mint)
   hotspots:
     - { x: 30.70, y: 22.82, w: 18.45, h: 52.29 }
     - { x: 33.96, y: 75.12, w: 15.19, h: 15.36 }
     - { x: 30.70, y: 5.39, w: 18.45, h: 17.43 }   # taras
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
+    - { type: image, file: 4.jpg }
+    - { type: image, file: 5.jpg }
+    - { type: image, file: 6.jpg }
 
 - key: blue
   floor: attic
   number: 5
   name:
-    pl: Niebieski (Chaber)
-    en: Blue (Cornflower)
+    pl: Pokój Niebieski (Chaber)
+    en: Blue Room (Cornflower)
   hotspots:
     - { x: 7.39, y: 10.45, w: 23.31, h: 34.67 }
     - { x: 7.39, y: 45.12, w: 11.76, h: 5.34 }
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
     - { type: video, file: v2.mp4, poster: v2.jpg }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
+    - { type: image, file: 4.jpg }
+    - { type: image, file: 5.jpg }
 
 - key: purple
   floor: attic
   number: 6
   name:
-    pl: Fioletowy (Bez)
-    en: Purple (Lilac)
+    pl: Pokój Fioletowy (Bez)
+    en: Purple Room (Lilac)
   hotspots:
     - { x: 7.39, y: 55.80, w: 17.24, h: 34.67 }
     - { x: 7.39, y: 50.46, w: 11.76, h: 5.34 }
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
 
 # Apartamenty na poddaszu domu. Dom nie ma mapki, więc floor: house nigdzie się jeszcze nie
 # renderuje; sposób linkowania do ustalenia (sekcja „Apartamenty w domu” na stronie głównej).
@@ -144,6 +218,12 @@
   hotspots: []
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
+    - { type: image, file: 4.jpg }
+    - { type: image, file: 5.jpg }
+    - { type: image, file: 6.jpg }
 
 - key: sunset
   floor: house
@@ -153,3 +233,6 @@
   hotspots: []
   media:
     - { type: video, file: v1.mp4, poster: v1.jpg }
+    - { type: image, file: 1.jpg }
+    - { type: image, file: 2.jpg }
+    - { type: image, file: 3.jpg }
