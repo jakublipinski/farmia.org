@@ -1,10 +1,14 @@
-eurpln: 4.1
-main_building: 2950
-main_building2: 3550
-appt: 400
-appt2: 500
-food: 180
-food2: 200
+eurpln: 4.2
+# Ceny za noc zależą od tego, która to noc pobytu: noce 1–2, noce 3–4, noc 5 i kolejne.
+main_building: 3050
+main_building2: 2750
+main_building3: 2550
+appt: 450
+appt2: 400
+appt3: 350
+food: 185
+food2: 175
+food3: 170
 sauna: 200
 wood: 50
 dog: 50
@@ -54,7 +58,7 @@ en:
   offer16: "Vegetarian cooking is a fascinating journey through diverse flavors and culinary techniques, allowing the discovery of healthy and tasty dishes. Our experience in this field includes a wide range of dishes, from simple salads and soups to more complex main courses. For example, our creamy pumpkin and lentil soup is highly appreciated, as is our quinoa salad with grilled vegetables and tahini sauce. We also specialize in preparing vegetarian versions of classic dishes, such as eggplant and zucchini lasagna or chickpea and spinach curry. Our kitchen is a place where the freshness of ingredients meets a passion for cooking, creating delicious and healthy meals that will satisfy even the most demanding gourmets."
 
   offer17: Pricing
-  offer18: Choose your Farmia and contact us to discuss the details.
+  offer18: The longer you stay, the less each additional night costs.
 
   offer19: Apartments in the house
   offer20: We have two large apartments in the attic of the house. Each with a bathroom and kitchenette.
@@ -67,11 +71,12 @@ en:
   map_ground: Ground floor plan of the main building
   map_attic: Attic floor plan of the main building
 
-  off_season: Off-season
-  season: Long weekends, Holidays
+  nights1: Nights 1–2
+  nights2: Nights 3–4
+  nights3: Night 5 onwards
   main_building: Rental of the Main Building (19 beds) per night
-  appt: Rental of the apartement in the house per night
-  food: Catering per day (breakfast, lunch, dinner)
+  appt: Rental of the apartment in the house per night
+  food: Meals (breakfast, lunch, dinner) per person per day
   sauna: Sauna (3h)
   wood: Firewood for bonfire
   dog: Fee for bringing a dog
@@ -134,13 +139,14 @@ pl:
   map_attic: Plan poddasza głównego budynku
 
   offer17: Cennik
-  offer18: Wybierz swoją Farmię i skontaktuj się z nami aby omówić szczegóły.
+  offer18: Im dłuższy pobyt, tym niższa cena za każdą kolejną dobę.
 
-  off_season: Poza sezonem
-  season: Długie weekendy, Święta
+  nights1: Doba 1–2
+  nights2: Doba 3–4
+  nights3: Doba 5 i kolejne
   main_building: Wynajem Głównego Budynku (19 łóżek) na dobę
   appt: Wynajem apartamentu w domu na dobę
-  food: Wyżywienie na dobę (śniadanie, obiad, kolacja)
+  food: Wyżywienie (śniadanie, obiad, kolacja) za osobę na dobę
   sauna: Sauna (3h)
   wood: Drewno na ognisko
   dog: Opłata za przyjazd z psem

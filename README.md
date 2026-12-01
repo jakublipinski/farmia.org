@@ -29,7 +29,9 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   strony Spotkania / Warsztaty / Pracowakacje, reszta ma własny include.
 - `_data/*.yml` – wszystkie teksty strony, w jednym pliku pod kluczami `pl:` i `en:`.
   Ceny są w `_data/offer.yml` w PLN; wersja EN przelicza je na EUR kursem `eurpln`
-  (`_includes/price.html`).
+  (`_includes/price.html`). Cena za noc zależy od tego, która to noc pobytu (noce 1–2, 3–4,
+  5 i kolejne), stąd po trzy wartości: `main_building`, `main_building2`, `main_building3` itd.
+  Nie ma już cen sezonowych. Sauna i drewno są liczone za sztukę.
 - `assets/css`, `assets/js` – gotowe bundle motywu (bez źródeł SCSS). `assets/img` – zdjęcia,
   galerie w podkatalogach (`barn`, `food`, …) opisanych w `_data/galleries.yml`, media pokoi w
   `rooms/<key>/` opisane w `_data/rooms.yml`.
@@ -60,6 +62,10 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   `_includes/index.html`, teksty i ceny w `_data/offer.yml` (osobny plik, żeby nie mieszać ich
   z tekstami menu i powitania w `index.yml`). Pliki `pl/offer.html` i `en/offer.html` zostały
   tylko jako przekierowania (`redirect_to`) ze starych adresów na `/pl/#offer` i `/en/#offer`.
+- **Formularz rezerwacji na stronie głównej stoi między cennikiem a kalendarzem.** Layout dokleja
+  `contact_form.html` na końcu każdej strony, więc `pl/index.html` i `en/index.html` mają
+  `no_contact_form: true`, a formularz jest włączany wprost w `_includes/index.html`. Include
+  nadpisuje zmienną `c`, dlatego zaraz po nim jest ponowne `assign c`.
 - **Pokoje nazywamy kolorem, z kwiatem w nawiasie**, np. „Biały (Rumianek)”, bo tak mówią o nich
   goście i gospodarze. Katalogi z mediami pokoi mają angielskie nazwy kolorów:
   `assets/img/rooms/<white|orange|yellow|red|green|blue|purple>/`. Mapowanie: white = Rumianek
