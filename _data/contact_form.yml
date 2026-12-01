@@ -7,7 +7,25 @@ en:
   guests: Number of Guests
   checkin: Check-in Date
   checkout: Check-out Date
-  message: Message
+  meals: Meals
+  meals_yes: Meals, please
+  meals_no: We cook for ourselves
+  apartments: Apartments in the house
+  sauna: Sauna sessions
+  bonfires: Bonfires
+  message: Message (tell us what you dream of at Farmia)
+  sum_title: Estimated price of your stay
+  sum_building: Main building
+  sum_apartments: Apartments in the house
+  sum_meals: Meals
+  sum_sauna: Sauna
+  sum_wood: Firewood for bonfire
+  sum_total: Total
+  sum_note: This is an estimate based on our price list. We will confirm the final price in our reply.
+  sum_no_dates: Enter your check-in and check-out dates to see the estimated price.
+  sum_min_stay: We accept bookings for a minimum of 2 nights.
+  sum_nights: night|nights|nights
+  sum_guests: guest|guests|guests
   send: Send
 pl:
   contact: Zarezerwuj Farmię
@@ -18,5 +36,23 @@ pl:
   guests: Liczba Gości
   checkin: Data Przyjazdu
   checkout: Data Wyjazdu
-  message: Wiadomość
+  meals: Wyżywienie
+  meals_yes: Poprosimy o posiłki
+  meals_no: Sami gotujemy
+  apartments: Apartamenty w domu
+  sauna: Sesje sauny
+  bonfires: Ogniska
+  message: Wiadomość (napisz co Ci się marzy na Farmii)
+  sum_title: Szacunkowa cena pobytu
+  sum_building: Główny Budynek
+  sum_apartments: Apartamenty w domu
+  sum_meals: Wyżywienie
+  sum_sauna: Sauna
+  sum_wood: Drewno na ognisko
+  sum_total: Razem
+  sum_note: To wstępne wyliczenie według cennika. Ostateczną cenę potwierdzimy w odpowiedzi.
+  sum_no_dates: Podaj daty przyjazdu i wyjazdu, aby zobaczyć szacunkową cenę.
+  sum_min_stay: Przyjmujemy rezerwacje na minimum 2 doby.
+  sum_nights: doba|doby|dób
+  sum_guests: osoba|osoby|osób
   send: Wyślij

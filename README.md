@@ -66,6 +66,15 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   `contact_form.html` na końcu każdej strony, więc `pl/index.html` i `en/index.html` mają
   `no_contact_form: true`, a formularz jest włączany wprost w `_includes/index.html`. Include
   nadpisuje zmienną `c`, dlatego zaraz po nim jest ponowne `assign c`.
+- **Formularz rezerwacji podpowiada termin.** Skrypt w `_includes/contact_form.html` pobiera
+  rezerwacje z `https://r.farmia.org/cal` (ten sam adres co kalendarz) i wpisuje najbliższy wolny
+  weekend, od piątku do niedzieli. Gdy kalendarz się nie wczyta, pola dat zostają puste.
+- **Formularz rezerwacji jest też kalkulatorem ceny.** Skrypt w `_includes/contact_form.html`
+  liczy szacunkową cenę z cen w `_data/offer.yml` (te same wartości co tabela cennika), więc
+  ceny zmienia się tylko tam. Główny budynek jest zawsze w cenie; apartamenty, wyżywienie
+  (goście × doby), sauna i drewno są doliczane według pól formularza. W wersji EN każda cena
+  jednostkowa jest najpierw przeliczana na pełne euro, tak jak w tabeli. Teksty podsumowania są
+  w `_data/contact_form.yml` (klucze `sum_*`; formy liczby mnogiej rozdzielone znakiem `|`).
 - **Pokoje nazywamy kolorem, z kwiatem w nawiasie**, np. „Biały (Rumianek)”, bo tak mówią o nich
   goście i gospodarze. Katalogi z mediami pokoi mają angielskie nazwy kolorów:
   `assets/img/rooms/<white|orange|yellow|red|green|blue|purple>/`. Mapowanie: white = Rumianek

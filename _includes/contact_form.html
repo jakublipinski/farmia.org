@@ -18,48 +18,84 @@
 
               <form action="https://submit-form.com/6DOABuLKM" data-botpoison-public-key="pk_5960f56b-8b6f-4d4f-a2aa-ef0b94fef4e9" id="contact-form">
                 <div class="row gx-3">
-                  <div class="col-md-6">
-                    <!-- Full name -->
+                  <div class="col-12">
                     <div class="mb-3">
-                      <label class="visually-hidden" for="user_name">{{c.user_name}}</label>
-                      <input class="form-control" id="user_name" name="user_name" type="text" placeholder="{{c.user_name}}" required />
-                    </div>
-            
-                    <!-- Phone number -->
-                    <div class="mb-3">
-                      <label class="visually-hidden" for="user_phone">{{c.phone_number}}</label>
-                      <input class="form-control" id="user_phone" name="user_phone" type="tel" placeholder="{{c.phone_number}}" required />
-                    </div>
-            
-                    <!-- Email address -->
-                    <div class="mb-3">
-                      <label class="visually-hidden" for="user_email">{{c.user_email}}</label>
-                      <input class="form-control" id="user_email" name="user_email" type="email" placeholder="{{c.user_email}}" required />
+                      <label class="form-label" for="user_name">{{c.user_name}}</label>
+                      <input class="form-control" id="user_name" name="user_name" type="text" required />
                     </div>
                   </div>
                   <div class="col-md-6">
-                    <!-- Guests -->
                     <div class="mb-3">
-                      <label class="visually-hidden" for="guests">{{c.guests}}</label>
-                      <input class="form-control" id="guests" name="guests" type="number" placeholder="{{c.guests}}" required />
+                      <label class="form-label" for="user_phone">{{c.phone_number}}</label>
+                      <input class="form-control" id="user_phone" name="user_phone" type="tel" required />
                     </div>
-            
-                    <!-- Checkin -->
+                  </div>
+                  <div class="col-md-6">
                     <div class="mb-3">
-                      <label class="visually-hidden" for="checkin">{{c.checkin}}</label>
-                      <input class="form-control" id="checkin" name="checkin" placeholder="{{c.checkin}}" onfocus="(this.type='date')" required />
+                      <label class="form-label" for="user_email">{{c.user_email}}</label>
+                      <input class="form-control" id="user_email" name="user_email" type="email" required />
                     </div>
-            
-                    <!-- Checkout -->
+                  </div>
+                  <div class="col-md-6">
                     <div class="mb-3">
-                      <label class="visually-hidden" for="checkout">{{c.checkout}}</label>
-                      <input class="form-control" id="checkout" name="checkout" placeholder="{{c.checkout}}" onfocus="(this.type='date')" value="" required />
+                      <label class="form-label" for="checkin">{{c.checkin}}</label>
+                      <input class="form-control" id="checkin" name="checkin" type="date" required />
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label class="form-label" for="checkout">{{c.checkout}}</label>
+                      <input class="form-control" id="checkout" name="checkout" type="date" required />
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label class="form-label" for="guests">{{c.guests}}</label>
+                      <input class="form-control" id="guests" name="guests" type="number" min="1" value="15" required />
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="mb-3">
+                      <label class="form-label" for="meals">{{c.meals}}</label>
+                      <select class="form-select" id="meals" name="meals">
+                        <option value="yes" selected>{{c.meals_yes}}</option>
+                        <option value="no">{{c.meals_no}}</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label class="form-label" for="apartments">{{c.apartments}}</label>
+                      <select class="form-select" id="apartments" name="apartments">
+                        <option value="0" selected>0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label class="form-label" for="sauna">{{c.sauna}}</label>
+                      <input class="form-control" id="sauna" name="sauna" type="number" min="0" value="0" />
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="mb-3">
+                      <label class="form-label" for="bonfires">{{c.bonfires}}</label>
+                      <input class="form-control" id="bonfires" name="bonfires" type="number" min="0" value="0" />
                     </div>
                   </div>
                   <div class="col-md-12">
                     <div class="mb-6">
-                        <textarea class="form-control" rows="5" id="message" name="message" placeholder="{{c.message}}" required></textarea>  
+                      <label class="form-label" for="message">{{c.message}}</label>
+                      <textarea class="form-control" rows="5" id="message" name="message" required></textarea>
                     </div>
+                  </div>
+                  <!-- Podsumowanie ceny (wypełnia skrypt poniżej) -->
+                  <div class="col-12">
+                    <div class="mb-6" id="price-summary" aria-live="polite"></div>
+                    <!-- to samo wyliczenie jako tekst, wysyłane ze zgłoszeniem -->
+                    <input type="hidden" id="estimate" name="estimate" value="" />
                   </div>
                   <div class="col text-center">
                     <!-- Button -->
@@ -79,6 +115,123 @@
                 formElement.addEventListener("botpoison-challenge-error", function () {
                   buttonElement.removeAttribute("disabled");
                 });
+
+                // Podpowiedz termin: najbliższy wolny weekend (piątek–niedziela) według kalendarza rezerwacji.
+                // Gdy kalendarz się nie wczyta, pola zostają puste.
+                (function () {
+                  var checkin = document.getElementById("checkin");
+                  var checkout = document.getElementById("checkout");
+                  var DAY = 24 * 60 * 60 * 1000;
+                  function iso(ms) { return new Date(ms).toISOString().slice(0, 10); }
+                  var now = new Date();
+                  var today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+                  // pierwszy piątek po dzisiejszym dniu
+                  var friday = today + DAY;
+                  while (new Date(friday).getUTCDay() !== 5) { friday += DAY; }
+
+                  fetch("https://r.farmia.org/cal?start=" + iso(today) + "&end=" + iso(today + 371 * DAY))
+                    .then(function (r) { return r.json(); })
+                    .then(function (events) {
+                      for (var i = 0; i < 52; i++, friday += 7 * DAY) {
+                        var from = iso(friday), to = iso(friday + 2 * DAY);
+                        // wydarzenie zajmuje dni od start do end (bez end); weekend to piątek, sobota, niedziela
+                        var busy = events.some(function (e) {
+                          return e.start.slice(0, 10) <= to && e.end.slice(0, 10) > from;
+                        });
+                        if (!busy) {
+                          if (checkin.value || checkout.value) { return; }
+                          checkin.type = "date"; checkin.value = from;
+                          checkout.type = "date"; checkout.value = to;
+                          if (window.farmiaRenderPrice) { window.farmiaRenderPrice(); }
+                          return;
+                        }
+                      }
+                    })
+                    .catch(function () {});
+                })();
+
+                // Kalkulator: szacunkowa cena pobytu liczona z cen w _data/offer.yml.
+                // Cena doby zależy od tego, która to doba pobytu (1–2, 3–4, 5 i kolejne).
+                (function () {
+                  {% assign o = site.data.offer %}
+                  var EUR = {% if page.lang == "pl" %}false{% else %}true{% endif %};
+                  var RATE = {{ o.eurpln }};
+                  var P = {
+                    building: [{{ o.main_building }}, {{ o.main_building2 }}, {{ o.main_building3 }}],
+                    apartment: [{{ o.appt }}, {{ o.appt2 }}, {{ o.appt3 }}],
+                    meals: [{{ o.food }}, {{ o.food2 }}, {{ o.food3 }}],
+                    sauna: {{ o.sauna }},
+                    wood: {{ o.wood }}
+                  };
+                  var T = {
+                    title: {{ c.sum_title | jsonify }},
+                    building: {{ c.sum_building | jsonify }},
+                    apartments: {{ c.sum_apartments | jsonify }},
+                    meals: {{ c.sum_meals | jsonify }},
+                    sauna: {{ c.sum_sauna | jsonify }},
+                    wood: {{ c.sum_wood | jsonify }},
+                    total: {{ c.sum_total | jsonify }},
+                    note: {{ c.sum_note | jsonify }},
+                    noDates: {{ c.sum_no_dates | jsonify }},
+                    minStay: {{ c.sum_min_stay | jsonify }},
+                    nights: {{ c.sum_nights | jsonify }}.split("|"),
+                    guests: {{ c.sum_guests | jsonify }}.split("|")
+                  };
+                  // Jak w tabeli cennika: w wersji EN każda cena jednostkowa jest przeliczana na pełne euro.
+                  function unit(pln) { return EUR ? Math.round(pln / RATE) : pln; }
+                  function money(v) { return v.toLocaleString(EUR ? "en-GB" : "pl-PL") + (EUR ? " €" : " zł"); }
+                  function tiered(prices, nights) {
+                    var sum = 0;
+                    for (var i = 1; i <= nights; i++) { sum += unit(prices[i <= 2 ? 0 : i <= 4 ? 1 : 2]); }
+                    return sum;
+                  }
+                  function plural(n, forms) {
+                    if (n === 1) { return forms[0]; }
+                    if (EUR) { return forms[1]; }
+                    var d = n % 10, h = n % 100;
+                    return (d >= 2 && d <= 4 && !(h >= 12 && h <= 14)) ? forms[1] : forms[2];
+                  }
+                  function num(id) { return Math.max(0, parseInt(document.getElementById(id).value, 10) || 0); }
+
+                  var box = document.getElementById("price-summary");
+                  var hidden = document.getElementById("estimate");
+                  function render() {
+                    hidden.value = "";
+                    var a = document.getElementById("checkin").value, b = document.getElementById("checkout").value;
+                    if (!a || !b) { box.innerHTML = '<p class="text-center mb-0">' + T.noDates + '</p>'; return; }
+                    var nights = Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
+                    if (!(nights >= 2)) { box.innerHTML = '<p class="text-center mb-0">' + T.minStay + '</p>'; return; }
+
+                    var guests = num("guests"), apartments = num("apartments"), sauna = num("sauna"), wood = num("bonfires");
+                    var n = nights + " " + plural(nights, T.nights);
+                    var lines = [[T.building + " (" + n + ")", tiered(P.building, nights)]];
+                    if (apartments) { lines.push([T.apartments + " (" + apartments + " × " + n + ")", apartments * tiered(P.apartment, nights)]); }
+                    if (document.getElementById("meals").value === "yes" && guests) {
+                      lines.push([T.meals + " (" + guests + " " + plural(guests, T.guests) + " × " + n + ")", guests * tiered(P.meals, nights)]);
+                    }
+                    if (sauna) { lines.push([T.sauna + " (" + sauna + " × " + money(unit(P.sauna)) + ")", sauna * unit(P.sauna)]); }
+                    if (wood) { lines.push([T.wood + " (" + wood + " × " + money(unit(P.wood)) + ")", wood * unit(P.wood)]); }
+
+                    var total = 0, rows = "", text = [];
+                    lines.forEach(function (l) {
+                      total += l[1];
+                      text.push(l[0] + ": " + money(l[1]));
+                      rows += '<tr><td class="text-start">' + l[0] + '</td><td class="text-end text-nowrap">' + money(l[1]) + '</td></tr>';
+                    });
+                    box.innerHTML = '<h3 class="h5 text-center mb-3">' + T.title + '</h3>' +
+                      '<table class="table mb-2"><tbody>' + rows + '</tbody>' +
+                      '<tfoot><tr><th class="text-start">' + T.total + '</th><th class="text-end text-nowrap">' + money(total) + '</th></tr></tfoot></table>' +
+                      '<p class="small text-center mb-0">' + T.note + '</p>';
+                    hidden.value = text.join("\n") + "\n" + T.total + ": " + money(total);
+                  }
+                  ["checkin", "checkout", "guests", "meals", "apartments", "sauna", "bonfires"].forEach(function (id) {
+                    var el = document.getElementById(id);
+                    el.addEventListener("input", render);
+                    el.addEventListener("change", render);
+                  });
+                  window.farmiaRenderPrice = render;
+                  render();
+                })();
 
                 document.getElementById('contact-form').addEventListener('submit', function(e) {
                   // Fire the Facebook Lead event
