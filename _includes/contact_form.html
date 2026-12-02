@@ -227,7 +227,7 @@
                         return e.start.slice(0, 10) <= b && e.end.slice(0, 10) > a;
                       })) { out.push(T.hintBusy); }
                     }
-                    hintBox.innerHTML = out.map(function (h) { return '<p class="small text-center mb-2">' + h + '</p>'; }).join("");
+                    hintBox.innerHTML = out.map(function (h) { return '<div class="alert alert-primary text-center fw-bold mb-2" role="status">' + h + '</div>'; }).join("");
                     hintBox.className = out.length ? "mb-4" : "";
                   }
                   function render() {
@@ -236,7 +236,8 @@
                     hints(a, b);
                     if (!a || !b) { box.innerHTML = '<p class="text-center mb-0">' + T.noDates + '</p>'; return; }
                     var nights = Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
-                    if (!(nights >= 2)) { box.innerHTML = '<p class="text-center mb-0">' + T.minStay + '</p>'; return; }
+                    // za krótki pobyt: ta sama ramka co podpowiedzi; przy błędnych datach wystarcza podpowiedź „sprawdź daty”
+                    if (!(nights >= 2)) { box.innerHTML = nights >= 1 ? '<div class="alert alert-primary text-center fw-bold mb-0" role="status">' + T.minStay + '</div>' : ''; return; }
 
                     var guests = num("guests"), apartments = num("apartments"), sauna = num("sauna"), wood = num("bonfires");
                     var n = nights + " " + plural(nights, T.nights);

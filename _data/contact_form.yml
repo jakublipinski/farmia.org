@@ -29,7 +29,7 @@ en:
   hint_need_one: This many guests need at least one apartment.
   hint_need_two: This many guests need two apartments.
   hint_max: Farmia can sleep 27 people at most.
-  hint_busy: "We already have a booking on these dates. Check the free dates <a href='/en/#dates'>in the calendar</a>."
+  hint_busy: "We already have a booking on these dates. Check the free dates <a class='alert-link' href='/en/#dates'>in the calendar</a>."
   hint_dates: Please check your arrival and departure dates.
   sum_nights: night|nights|nights
   sum_guests: guest|guests|guests
@@ -65,7 +65,7 @@ pl:
   hint_need_one: Przy tej liczbie osób potrzebny jest co najmniej jeden apartament.
   hint_need_two: Przy tej liczbie osób potrzebne są dwa apartamenty.
   hint_max: Na Farmii możemy przenocować maksymalnie 27 osób.
-  hint_busy: "W tym terminie mamy już rezerwację. Sprawdź wolne terminy <a href='/pl/#dates'>w kalendarzu</a>."
+  hint_busy: "W tym terminie mamy już rezerwację. Sprawdź wolne terminy <a class='alert-link' href='/pl/#dates'>w kalendarzu</a>."
   hint_dates: Sprawdź daty przyjazdu i wyjazdu.
   sum_nights: doba|doby|dób
   sum_guests: osoba|osoby|osób

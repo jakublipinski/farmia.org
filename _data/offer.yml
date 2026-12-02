@@ -15,13 +15,13 @@ wood: 50
 en:
   offer: Offer
   offer2: What do we offer?
-  offer3: "We rent out the whole homestead exclusively, always to one group at a time. You have the entire main building at your disposal, as well as the barn and the whole farmyard. Larger groups can add one or two apartments in the attic of our house, each for up to four people. We do not rent out single rooms, and the price of the building does not depend on the number of guests. Bookings are for a minimum of two nights."
+  offer3: "We rent out the whole homestead exclusively, always to one group at a time. You have the entire main building, which sleeps up to 19, at your disposal, as well as the barn and the whole farmyard. Larger groups can add one or two apartments in the attic of our house, each for up to 4 people. We do not rent out single rooms, and the price of the building does not depend on the number of guests. Bookings are for a minimum of two nights."
   offer4: Main building
   offer5: "Our main building is a freshly renovated old Prussian pigsty built of red brick. It has seven rooms, each with its own shower room, and <a class='text-reset' href='#faq-capacity'>sleeps 19</a>. It is most comfortable for up to 15 people. The four additional places are mattresses on mezzanines reached by a ladder. The building is open all year round: underfloor heating runs on a heat pump, and there is a wood-burning stove in the living room. Bed linen, towels and cleaning are included."
   offer6: |
     On the ground floor, there are:
     1. [Hallway](#){: .text-reset data-room-open="room-hallway-open"}.
-    2. [White Room (Chamomile)](#){: .text-reset data-room-open="room-white-open"}. Double bed. Bathroom with shower. Pet-friendly room.
+    2. [White Room (Chamomile)](#){: .text-reset data-room-open="room-white-open"}. Double bed. Bathroom with shower. The only dog-friendly room.
     3. Fully equipped [kitchen](#){: .text-reset data-room-open="room-kitchen-open"} with gas stove, electric oven, and dishwasher.
     4. [Dining room and living room](#){: .text-reset data-room-open="room-salon-open"} with a wood fireplace.
     5. [Dry sauna](#){: .text-reset data-room-open="room-sauna-open"}.
@@ -38,16 +38,16 @@ en:
       The building has underfloor heating and recuperation. The sauna is powered by an electric stove.
   offer8: The Barn
   offer9: Our barn is a masterpiece of Polish carpentry listed in the register of historic monuments. We make this space available for workshops, meals, and meetings.
-  offer10: "We provide guests with 200㎡ of barn space. The floor has a concrete surface. The barn offers coolness on hot days and shelter from the wind. It is not heated. You can <a class='text-reset' href='#faq-equipment'>watch movies</a> there, have a conversation during a meal, or practice yoga. There is light, electricity, and wireless internet access."
+  offer10: "We provide guests with 200㎡ of <a class='text-reset' href='gallery#barn'>barn space</a>. The floor has a concrete surface. The barn offers coolness on hot days and shelter from the wind. It is not heated. You can <a class='text-reset' href='#faq-equipment'>watch movies</a> there, have a conversation during a meal, or practice yoga. There is light, electricity, and wireless internet access."
   offer11: Farmyard
   offer12: We invite guests to use our farmyard organized based on the original Warmian farm.
   offer13: |
     Our area consists of the following elements:
-    1. Main building for guests.
+    1. [Main building](gallery#rooms){: .text-reset} for guests.
     2. Terrace.
     3. Pond.
-    4. The Barn.
-    5. The House.
+    4. [The Barn](gallery#barn){: .text-reset}.
+    5. [The House](gallery#apts){: .text-reset}.
     6. Unused farm building.
     7. Bonfire area.
     8. Chill area (hammocks).
@@ -74,7 +74,7 @@ en:
   nights2: Nights 3–4
   nights3: Night 5 onwards
   main_building: Rental of the Main Building (19 beds) per night
-  appt: Rental of the apartment in the house per night
+  appt: Rental of an apartment in the house (4 beds) per night
   food: Meals (breakfast, lunch, dinner) per person per day
   sauna: Sauna (3h)
   wood: Firewood for bonfire
@@ -84,13 +84,13 @@ en:
 pl:
   offer: Oferta
   offer2: Co mamy do zaoferowania?
-  offer3: "Całe siedlisko wynajmujemy na wyłączność, zawsze jednej grupie. Do dyspozycji jest cały główny budynek, a także stodoła i całe obejście. Gdy grupa jest większa, można dobrać jeden lub dwa apartamenty na poddaszu naszego domu, każdy dla maksymalnie czterech osób. Nie wynajmujemy pojedynczych pokoi, a cena budynku nie zależy od liczby osób. Przyjmujemy rezerwacje na minimum dwie doby."
+  offer3: "Całe siedlisko wynajmujemy na wyłączność, zawsze jednej grupie. Do dyspozycji jest cały główny budynek, który pomieści do 19 osób, a także stodoła i całe obejście. Gdy grupa jest większa, można dobrać jeden lub dwa apartamenty na poddaszu naszego domu, każdy dla maksymalnie 4 osób. Nie wynajmujemy pojedynczych pokoi, a cena budynku nie zależy od liczby osób. Przyjmujemy rezerwacje na minimum dwie doby."
   offer4: Główny budynek
   offer5: "Nasz główny budynek to świeżo wyremontowany stary pruski chlew z czerwonej cegły. Ma siedem pokoi, każdy z własną łazienką z prysznicem, i <a class='text-reset' href='#faq-capacity'>19 miejsc do spania</a>. Najwygodniej śpi się w nim do 15 osób. Dodatkowe cztery miejsca to materace na antresolach, na które wchodzi się po drabince. Budynek jest całoroczny: ogrzewanie podłogowe zasila pompa ciepła, a w salonie stoi koza na drewno. Pościel, ręczniki i sprzątanie są w cenie."
   offer6: |
     Na parterze znajdują się:
     1. [Przedpokój](#){: .text-reset data-room-open="room-hallway-open"}.
-    2. [Pokój Biały (Rumianek)](#){: .text-reset data-room-open="room-white-open"}. Łóżko dwuosobowe. Łazienka z prysznicem. Pokój psiolubny.
+    2. [Pokój Biały (Rumianek)](#){: .text-reset data-room-open="room-white-open"}. Łóżko dwuosobowe. Łazienka z prysznicem. Jedyny pokój psiolubny.
     3. W pełni wyposażona [kuchnia](#){: .text-reset data-room-open="room-kitchen-open"} z kuchenką gazową, elektrycznym piekarnikiem i zmywarką.
     4. [Jadalnia i salon](#){: .text-reset data-room-open="room-salon-open"} z kominkiem (kozą) opalanych drewnem.
     5. [Sauna sucha](#){: .text-reset data-room-open="room-sauna-open"}.
@@ -107,16 +107,16 @@ pl:
       W budynku jest ogrzewanie podłogowe i rekuperacja. Sauna zasilana jest piecem elektrycznym.
   offer8: Stodoła
   offer9: Nasza stodoła to wpisany do rejestru zabytków majsterszyk sztuki polskiego ciesielstwa. Udostępniamy tę powierzchnię na warsztaty, posiłki, spotkania.
-  offer10: "Udostępniamy gościom 200㎡ stodoły. Na podłodze jest tam betonowa posadzka. Stodoła oferuje chłód w upalne dni i osłonę przed wiatrem. Nie jest ogrzewana. Można tam <a class='text-reset' href='#faq-equipment'>oglądać filmy</a>, porozmawiać podczas wspólnego posiłku, poćwiczyć jogę. Jest tam światło, elektryczność i bezprzewodowy dostęp do internetu."
+  offer10: "Udostępniamy gościom 200㎡ <a class='text-reset' href='gallery#barn'>stodoły</a>. Na podłodze jest tam betonowa posadzka. Stodoła oferuje chłód w upalne dni i osłonę przed wiatrem. Nie jest ogrzewana. Można tam <a class='text-reset' href='#faq-equipment'>oglądać filmy</a>, porozmawiać podczas wspólnego posiłku, poćwiczyć jogę. Jest tam światło, elektryczność i bezprzewodowy dostęp do internetu."
   offer11: Obejście
   offer12: Zapraszamy gości do korzystania z naszego obejścia zorganizowanego na bazie oryginalnego warmińskiego gospodarstwa.
   offer13: |
     Na nasz teren składają się następujące elementy:
-    1. Główny budynek dla gości.
+    1. [Główny budynek](gallery#rooms){: .text-reset} dla gości.
     2. Taras
     3. Staw.
-    4. Stodoła.
-    5. Dom.
+    4. [Stodoła](gallery#barn){: .text-reset}.
+    5. [Dom](gallery#apts){: .text-reset}.
     6. Nieużywany budynek gospodarczy.
     7. Miejsce na ognisko.
     8. Strefa relaksu (hamaki).
@@ -143,7 +143,7 @@ pl:
   nights2: Doba 3–4
   nights3: Doba 5 i kolejne
   main_building: Wynajem Głównego Budynku (19 łóżek) na dobę
-  appt: Wynajem apartamentu w domu na dobę
+  appt: Wynajem apartamentu w domu (4 łóżka) na dobę
   food: Wyżywienie (śniadanie, obiad, kolacja) za osobę na dobę
   sauna: Sauna (3h)
   wood: Drewno na ognisko

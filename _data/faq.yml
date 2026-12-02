@@ -9,7 +9,7 @@
 # której nikt jeszcze nie sprawdził. Kwoty są tu wpisane ręcznie, nie pochodzą z offer.yml.
 pl:
   title: Pytania i odpowiedzi
-  intro: Zebraliśmy odpowiedzi na pytania, które goście zadają nam najczęściej. Jeśli nie ma tu Twojego, napisz do nas.
+  intro: "Zebraliśmy odpowiedzi na pytania, które goście zadają nam najczęściej. Jeśli nie ma tu Twojego, <a href='contact'>napisz do nas</a>."
   groups:
     - title: Rezerwacja i płatność
       items:
@@ -83,7 +83,7 @@ pl:
           a: Jeśli korzystacie z naszego wyżywienia, jesteśmy cały czas na miejscu. Śpimy w domu obok. Jeśli przyjeżdżacie z własnym wyżywieniem, może nas nie być na miejscu, ale zawsze ktoś z nas lub zaprzyjaźniona osoba ze wsi czeka na Was przy przyjeździe i otwiera budynek. Przed przyjazdem wysyłamy instrukcję obsługi Farmii z naszymi numerami telefonów.
 en:
   title: Questions and answers
-  intro: Here are the answers to the questions our guests ask most often. If yours is not here, write to us.
+  intro: "Here are the answers to the questions our guests ask most often. If yours is not here, <a href='contact'>write to us</a>."
   groups:
     - title: Booking and payment
       items:
