@@ -340,7 +340,7 @@
       {% include contact_form.html %}
       {% assign c = site.data.offer[page.lang] %}
 
-      <article class="py-7 py-md-9">
+      <article class="py-7 py-md-9" id="dates">
         <div class="container">
           <div class="row justify-content-center">
             <div class="col-12 col-md-8 col-lg-6 text-center">
@@ -388,3 +388,5 @@
           </div>
         </div>
       </article>
+
+      {% include faq.html %}

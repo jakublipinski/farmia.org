@@ -132,3 +132,15 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   atrybutów kramdown); kliknięcie przekazuje ten sam skrypt co obszary na mapce. Styl: szary tekst
   jak reszta listy plus podkreślenie (`text-reset`), bez pomarańczowego koloru linków motywu.
   Podstrona Oferta używa tych samych klikalnych mapek, żeby linki miały tam cel.
+- **Sekcja „Pytania i odpowiedzi” (`#faq`) jest na stronie głównej pod kalendarzem.** Treść trzyma
+  `_data/faq.yml` (grupy pytań, osobno `pl` i `en`, w tej samej kolejności), a wyświetla ją
+  `_includes/faq.html` jako akordeon Bootstrapa, osobny dla każdej grupy. Pytanie z pustą
+  odpowiedzią (`a: ""`) nie jest wyświetlane, więc niedokończone odpowiedzi nie trafiają na stronę.
+  Każde pytanie ma stałe `id` (wspólne dla `pl` i `en`); link do pytania to `/pl/#faq-<id>`, a skrypt
+  w `faq.html` rozwija wskazaną odpowiedź. Nie zmieniamy `id` istniejących pytań.
+  Kwoty w odpowiedziach są wpisane ręcznie i nie pochodzą z `offer.yml` – po zmianie cennika trzeba
+  je sprawdzić. Komentarze „DO POTWIERDZENIA” i „DO UZUPEŁNIENIA” w pliku oznaczają treści z dawnych
+  maili (`faq_report.md`), których gospodarze jeszcze nie zatwierdzili.
+- **Lewa część menu ma pięć kotwic:** `#offer`, `#pricing`, `#reservation`, `#dates` (kalendarz)
+  i `#faq`. Na szerokości 992–1199 px odstępy między pozycjami są zmniejszone w `custom.css`,
+  żeby ostatnia pozycja nie nachodziła na wyśrodkowane logo.

@@ -7,7 +7,7 @@
   margin-right: auto;
 }
 
-/* Lewa część menu to kotwice do sekcji strony głównej (#offer, #pricing, #reservation).
+/* Lewa część menu to kotwice do sekcji strony głównej (#offer, #pricing, #reservation, #dates, #faq).
    Przyklejony navbar zasłaniałby początek sekcji, więc cel przewijania dostaje górny margines.
    .gallery-anchor to nagłówki sekcji i pomieszczeń na stronie Zdjęcia (cele linków z indeksu). */
 html {
@@ -16,6 +16,18 @@ html {
 #offer,
 #pricing,
 #reservation,
+#dates,
+#faq,
+#faq .accordion-item,
 .gallery-anchor {
   scroll-margin-top: 6rem;
+}
+
+/* Lewa część menu ma pięć pozycji. Na wąskim desktopie (992–1199 px) ostatnia nachodziłaby
+   na wyśrodkowane logo, więc w tym zakresie odstępy między pozycjami są mniejsze. */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar-expand-lg .navbar-nav .nav-link {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
 }

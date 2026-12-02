@@ -11,7 +11,6 @@ food2: 175
 food3: 170
 sauna: 200
 wood: 50
-dog: 50
 
 en:
   offer: Offer
@@ -79,7 +78,6 @@ en:
   food: Meals (breakfast, lunch, dinner) per person per day
   sauna: Sauna (3h)
   wood: Firewood for bonfire
-  dog: Fee for bringing a dog
   details: We accept bookings for a minimum of 2 nights. We have space for one dog at Farmia. Please inform us if you are coming with a pet.
   calendar1: Our calendar
   calendar2: Below you can see our confirmed reservations. Check our availability and book your date.
@@ -149,7 +147,6 @@ pl:
   food: Wyżywienie (śniadanie, obiad, kolacja) za osobę na dobę
   sauna: Sauna (3h)
   wood: Drewno na ognisko
-  dog: Opłata za przyjazd z psem
   details: Przyjmujemy rezerwacje na minimum 2 doby. Na Farmii mamy miejsce na jednego psa. Prosimy o informację o przyjeździe z pupilem.
   calendar1: Nasz kalendarz
   calendar2: Poniżej prezentujemy nasze potwierdzone rezerwacje. Sprawdź naszą dostępność i zarezerwuj swój termin.

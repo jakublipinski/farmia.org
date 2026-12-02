@@ -1,0 +1,155 @@
+# Pytania i odpowiedzi (sekcja #faq na stronie głównej, pod kalendarzem).
+# Pytanie z pustą odpowiedzią (a: "") NIE jest wyświetlane na stronie – wystarczy wpisać treść,
+# żeby się pojawiło. Listy pl i en muszą mieć te same pytania w tej samej kolejności.
+# id to stała nazwa pytania, wspólna dla pl i en: link do pytania to /pl/#faq-<id>, np. /pl/#faq-deposit.
+# Nie zmieniaj id istniejącego pytania, bo przestaną działać prowadzące do niego linki.
+# Komentarz "DO POTWIERDZENIA" oznacza odpowiedź przepisaną z dawnych maili (faq_report.md),
+# której nikt jeszcze nie sprawdził. Kwoty są tu wpisane ręcznie, nie pochodzą z offer.yml.
+pl:
+  title: Pytania i odpowiedzi
+  intro: Zebraliśmy odpowiedzi na pytania, które goście zadają nam najczęściej. Jeśli nie ma tu Twojego, napisz do nas.
+  groups:
+    - title: Rezerwacja i płatność
+      items:
+        - id: booking
+          q: Jak zarezerwować termin?
+          a: Sprawdź termin w kalendarzu i wyślij zapytanie przez formularz albo mailem. Odpiszemy z potwierdzeniem dostępności i ceny. Zrobimy wstępną rezerwację, która zostanie potwierdzona i pojawi się w naszym kalendarzu po wpłacie zadatku.
+        - id: deposit
+          q: Ile wynosi zadatek i kiedy trzeba go wpłacić?
+          a: Zadatek wynosi 3000 zł i można go wpłacić przelewem lub BLIK-iem. Zaliczamy go na poczet ceny pobytu. Termin jest zarezerwowany od chwili, gdy zadatek do nas dotrze.
+        - id: cancellation
+          q: Czy zadatek jest zwrotny, jeśli musimy odwołać pobyt?
+          a: Zadatek zwracamy w całości, jeśli uda nam się znaleźć inną grupę na ten sam termin. W przeciwnym razie zadatek przepada.
+        - id: balance
+          q: Kiedy i jak płacimy pozostałą kwotę?
+          a: Pozostałą kwotę rozliczamy najpóźniej w dniu przyjazdu, przelewem przed przyjazdem albo gotówką na miejscu. Za saunę i ogniska można zapłacić razem na koniec pobytu.
+        - id: invoice
+          q: Czy wystawiacie faktury i czy ceny są brutto?
+          a: Ceny w cenniku są ostateczne. Na prośbę wystawiamy rachunek z agroturystyki bez VAT, z danymi Twojej firmy i NIP-em. Faktur VAT nie wystawiamy.
+        - id: check-in
+          q: O której godzinie zaczyna się i kończy pobyt?
+          a: Godziny przyjazdu i wyjazdu ustalamy z każdą grupą osobno, zwykle pod plan posiłków. Wcześniejszy przyjazd organizatorów, którzy chcą przygotować przestrzeń, zazwyczaj nie jest problemem. Daj nam tylko znać, o której będziecie, aby wszystko było dla Was gotowe.
+    - title: Dom i noclegi
+      items:
+        - id: capacity
+          q: Ile osób może u Was nocować?
+          a: Główny budynek ma siedem pokoi i 19 miejsc do spania. Najwygodniej śpi się w nim do 15 osób, bo pozostałe cztery miejsca to materace na antresolach. Większa grupa może dobrać jeden lub dwa apartamenty na poddaszu naszego domu, każdy dla maksymalnie czterech osób. Razem przenocujemy do 27 osób.
+        - id: single-room
+          q: Czy można wynająć pojedynczy pokój?
+          a: Nie. Całe siedlisko wynajmujemy na wyłączność, zawsze jednej grupie. Cena głównego budynku nie zależy od liczby osób.
+        - id: cot
+          q: Czy są dostawki i łóżeczko dla dziecka?
+          a: Stałych dostawek w pokojach nie mamy. Mamy jedno łóżeczko dla małego dziecka, bez dodatkowej opłaty. Daj znać przy rezerwacji, w którym pokoju je przygotować, i zabierz pościel w dziecięcym rozmiarze.
+        - id: dog
+          q: Czy możemy przyjechać z psem?
+          a: Tak, mamy miejsce na jednego psa w Pokoju Białym (Rumianek). Prosimy o informację o pupilu przy rezerwacji i sprzątanie po nim.
+    - title: Wyżywienie
+      items:
+        - id: partial-meals
+          q: Czy możemy zamówić tylko część posiłków?
+          a: Przy dłuższych pobytach można zamówić tylko część posiłków, na przykład śniadania i obiady albo obiady i kolacje. Zakres posiłków i cenę ustalamy indywidualnie. Napiszcie do nas wcześniej, a umówimy też menu i godziny.
+        - id: diets
+          q: Czy uwzględniacie diety i alergie pokarmowe?
+          a: Tak. Gotujemy tradycyjnie, wegetariańsko, wegańsko, w razie potrzeby bez glutenu i bez laktozy. Uwzględniamy też alergie i nietolerancje. Przed przyjazdem prześlij nam listę diet z liczbą osób.
+        - id: children-meals
+          q: Ile kosztuje wyżywienie dzieci?
+          a: Dzieci do 3 lat jedzą u nas bezpłatnie. Dzieci w wieku od 3 do 10 lat dostają pół porcji za połowę ceny.
+        - id: kitchen
+          q: Czy możemy gotować sami i jak wyposażona jest kuchnia?
+          a: Tak, możecie gotować sami albo przywieźć własnego kucharza, bez dopłaty. W kuchni jest kuchenka z pięcioma palnikami gazowymi, piekarnik elektryczny, zmywarka, dwa zlewy, mikser planetarny, blender, duże garnki, patelnie, ekspres przelewowy, kawiarki i zastawa na 22 osoby. Najbliższy sklep jest w Pelniku (4,6 km), większe zakupy zrobicie w Łukcie (ok. 9 km).
+    - title: Warsztaty i wydarzenia
+      items:
+        - id: workshop-space
+          q: Gdzie można prowadzić zajęcia i ile osób się zmieści?
+          a: Od późnej wiosny do wczesnej jesieni grupy pracują w stodole. Cała stodoła ma 500 m², a jej część robocza z betonową posadzką 200 m². Jest tam światło, prąd i WiFi, ale nie ma ogrzewania. W chłodniejsze miesiące salą warsztatową jest apartament na poddaszu naszego domu, który mieści 13 mat. Na rozmowy w kręgu nadaje się też salon z kominkiem w głównym budynku.
+        - id: equipment
+          q: "Jaki sprzęt jest na miejscu: maty, rzutnik, nagłośnienie?"
+          a: Mamy rzutnik, do którego można podłączyć się bezprzewodowo lub kablem HDMI, flipchart i mały głośnik Bluetooth Sonos. Obraz z rzutnika jest dobrze widoczny po zmroku. Na miejscu są też koce i krzesła. Mat ani akcesoriów do jogi nie zapewniamy, więc zabierzcie własne.
+        - id: events
+          q: Czy można u Was zorganizować wesele lub imprezę?
+          a: W trosce o sąsiadów nie organizujemy wesel ani głośnych imprez. Można natomiast zorganizować spotkanie rodzinne, integracyjne lub warsztaty. Napiszcie do nas wcześniej, ustalimy szczegóły.
+    - title: Na miejscu
+      items:
+        - id: sauna
+          q: Jak zamówić saunę i ognisko?
+          a: Sauny nie trzeba rezerwować przed przyjazdem. Wystarczy powiedzieć nam na miejscu, kiedy chcecie z niej skorzystać, z półtoragodzinnym wyprzedzeniem, bo tyle się nagrzewa. Drewno i podpałkę na ognisko przygotowujemy my. Ceny są w cenniku. W stodole i wokół niej nie wolno używać ognia.
+        - id: getting-there
+          q: Jak do Was dojechać i gdzie zaparkować?
+          a: Adres Farmii to Stękiny 3. Samochody zostawiacie na parkingu przy stodole. Nie wjeżdżajcie na trawnik. Najbliższe stacje kolejowe to Wołowno (3,6 km) i Godki (4,1 km), ale Uber i Bolt jeżdżą tylko z Olsztyna Zachodniego. Bez samochodu najwygodniej dojechać pociągiem do Olsztyna Zachodniego, a stamtąd taksówką, Uberem lub Boltem (ok. 80–110 zł).
+        - id: hosts
+          q: Czy gospodarze są na miejscu podczas pobytu?
+          a: Jeśli korzystacie z naszego wyżywienia, jesteśmy cały czas na miejscu. Śpimy w domu obok. Jeśli przyjeżdżacie z własnym wyżywieniem, może nas nie być na miejscu, ale zawsze ktoś z nas lub zaprzyjaźniona osoba ze wsi czeka na Was przy przyjeździe i otwiera budynek. Przed przyjazdem wysyłamy instrukcję obsługi Farmii z naszymi numerami telefonów.
+en:
+  title: Questions and answers
+  intro: Here are the answers to the questions our guests ask most often. If yours is not here, write to us.
+  groups:
+    - title: Booking and payment
+      items:
+        - id: booking
+          q: How do I book a stay?
+          a: Check the date in the calendar and send us a request through the form or by email. We will reply to confirm availability and the price. We then make a provisional booking, which is confirmed and appears in our calendar once the deposit is paid.
+        - id: deposit
+          q: How much is the deposit and when is it due?
+          a: The deposit is PLN 3,000, payable by bank transfer or BLIK. It counts towards the price of your stay. The date is reserved from the moment the deposit reaches us.
+        - id: cancellation
+          q: Is the deposit refundable if we have to cancel?
+          a: We refund the deposit in full if we manage to find another group for the same dates. Otherwise the deposit is forfeited.
+        - id: balance
+          q: When and how do we pay the balance?
+          a: The balance is due on the day of arrival at the latest, by bank transfer before you arrive or in cash on site. You can pay for the sauna and bonfires together at the end of your stay.
+        - id: invoice
+          q: Do you issue invoices, and do the prices include VAT?
+          a: The prices in the price list are final. On request we issue an agritourism receipt without VAT, with your company details and tax number. We do not issue VAT invoices.
+        - id: check-in
+          q: What are the check-in and check-out times?
+          a: We agree arrival and departure times with each group, usually around the meal plan. Organisers who want to arrive early to set up are usually welcome to. Just let us know when you will be here, so that everything is ready for you.
+    - title: The house and sleeping
+      items:
+        - id: capacity
+          q: How many people can stay overnight?
+          a: The main building has seven rooms and sleeps 19. It is most comfortable for up to 15, because the other four places are mattresses on mezzanines. A larger group can add one or two apartments in the attic of our house, each for up to four people. Altogether we can sleep up to 27 people.
+        - id: single-room
+          q: Can we book a single room?
+          a: No. We rent out the whole homestead exclusively, always to one group at a time. The price of the main building does not depend on the number of guests.
+        - id: cot
+          q: Are extra beds and a baby cot available?
+          a: The rooms have no fixed extra beds. We have one cot for a small child, at no extra charge. Tell us when booking which room to set it up in, and bring child-size bedding.
+        - id: dog
+          q: Can we bring a dog?
+          a: Yes, we have space for one dog, in the White Room (Chamomile). Please let us know about your pet when booking and clean up after it.
+    - title: Meals
+      items:
+        - id: partial-meals
+          q: Can we order only some of the meals?
+          a: For longer stays you can order only some of the meals, for example breakfasts and lunches, or lunches and dinners. We agree the range of meals and the price individually. Write to us in advance and we will also arrange the menu and meal times.
+        - id: diets
+          q: Do you cater for special diets and food allergies?
+          a: Yes. We cook traditional, vegetarian and vegan meals, and gluten-free or lactose-free ones when needed. We also cater for allergies and intolerances. Please send us a list of diets with the number of people before you arrive.
+        - id: children-meals
+          q: How much are meals for children?
+          a: Children under 3 eat free of charge. Children aged 3 to 10 get a half portion at half price.
+        - id: kitchen
+          q: Can we cook for ourselves, and how is the kitchen equipped?
+          a: Yes, you can cook for yourselves or bring your own chef, at no extra charge. The kitchen has a cooker with five gas burners, an electric oven, a dishwasher, two sinks, a stand mixer, a blender, large pots, pans, a filter coffee machine, moka pots and tableware for 22 people. The nearest shop is in Pelnik (4.6 km), and there is a supermarket in Łukta (about 9 km).
+    - title: Workshops and events
+      items:
+        - id: workshop-space
+          q: Where can we run workshops and how many people fit?
+          a: From late spring to early autumn, groups work in the barn. The whole barn is 500 m², and its working area with a concrete floor is 200 m². It has light, electricity and WiFi, but no heating. In the colder months the workshop room is an apartment in the attic of our house, which fits 13 mats. The living room with a fireplace in the main building also works well for talking in a circle.
+        - id: equipment
+          q: "What equipment is on site: mats, projector, sound system?"
+          a: We have a projector that you can connect to wirelessly or with an HDMI cable, a flipchart and a small Sonos Bluetooth speaker. The projector picture is clearly visible after dark. There are also blankets and chairs. We do not provide yoga mats or props, so please bring your own.
+        - id: events
+          q: Can we hold a wedding or a party at Farmia?
+          a: Out of consideration for our neighbours, we do not host weddings or loud parties. You are welcome to hold a family gathering, a team retreat or a workshop. Write to us in advance and we will agree the details.
+    - title: During your stay
+      items:
+        - id: sauna
+          q: How do we book the sauna and a bonfire?
+          a: You do not need to book the sauna before you arrive. Just tell us on site when you would like to use it, an hour and a half ahead, because that is how long it takes to heat up. We prepare the firewood and kindling for the bonfire. The prices are in the price list. Fire is not allowed in or around the barn.
+        - id: getting-there
+          q: How do we get there and where can we park?
+          a: The address of Farmia is Stękiny 3. Please leave your cars in the car park by the barn and do not drive onto the lawn. The nearest railway stations are Wołowno (3.6 km) and Godki (4.1 km), but Uber and Bolt only run from Olsztyn Zachodni. Without a car, the easiest way is to take a train to Olsztyn Zachodni and continue by taxi, Uber or Bolt (about PLN 80–110).
+        - id: hosts
+          q: Are the hosts on site during our stay?
+          a: If you have meals with us, we are on site the whole time. We sleep in the house next door. If you bring your own food, we may not be around, but one of us or a friend from the village is always there to let you in when you arrive. Before your stay we send you the Farmia guide with our phone numbers.

@@ -2,6 +2,8 @@ en:
   offer: Offer
   pricing: Pricing
   book: Book now
+  dates: Availability
+  faq: FAQ
   gallery: Gallery
   neighborhood: Neighborhood
   about: About Us
@@ -28,6 +30,8 @@ pl:
   offer: Oferta
   pricing: Cennik
   book: Rezerwuj
+  dates: Terminy
+  faq: Pytania
   gallery: Zdjęcia
   neighborhood: Okolica
   about: O&nbsp;Nas
