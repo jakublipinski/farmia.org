@@ -93,6 +93,8 @@
                   </div>
                   <!-- Podsumowanie ceny (wypełnia skrypt poniżej) -->
                   <div class="col-12">
+                    <!-- podpowiedzi do wpisanych danych (liczba osób, termin); niczego nie blokują -->
+                    <div id="form-hints" aria-live="polite"></div>
                     <div class="mb-3" id="price-summary" aria-live="polite"></div>
                     <!-- link do pytania o rezerwację i zadatek; pełny adres, bo formularz jest też na podstronach -->
                     <p class="small text-center mb-6"><a href="/{{ page.lang }}/#faq-booking">{{c.faq_booking}}</a></p>
@@ -134,6 +136,9 @@
                   fetch("https://r.farmia.org/cal?start=" + iso(today) + "&end=" + iso(today + 371 * DAY))
                     .then(function (r) { return r.json(); })
                     .then(function (events) {
+                      // rezerwacje z kalendarza przydają się też podpowiedziom w kalkulatorze
+                      window.farmiaEvents = events;
+                      if (window.farmiaRenderPrice) { window.farmiaRenderPrice(); }
                       for (var i = 0; i < 52; i++, friday += 7 * DAY) {
                         var from = iso(friday), to = iso(friday + 2 * DAY);
                         // wydarzenie zajmuje dni od start do end (bez end); weekend to piątek, sobota, niedziela
@@ -177,8 +182,16 @@
                     noDates: {{ c.sum_no_dates | jsonify }},
                     minStay: {{ c.sum_min_stay | jsonify }},
                     nights: {{ c.sum_nights | jsonify }}.split("|"),
-                    guests: {{ c.sum_guests | jsonify }}.split("|")
+                    guests: {{ c.sum_guests | jsonify }}.split("|"),
+                    hintComfort: {{ c.hint_comfort | jsonify }},
+                    hintNeedOne: {{ c.hint_need_one | jsonify }},
+                    hintNeedTwo: {{ c.hint_need_two | jsonify }},
+                    hintMax: {{ c.hint_max | jsonify }},
+                    hintBusy: {{ c.hint_busy | jsonify }},
+                    hintDates: {{ c.hint_dates | jsonify }}
                   };
+                  // Miejsca do spania: główny budynek 19 (wygodnie do 15), każdy z dwóch apartamentów 4.
+                  var COMFORT = 15, BUILDING = 19, APARTMENT = 4, MAX = BUILDING + 2 * APARTMENT;
                   // Jak w tabeli cennika: w wersji EN każda cena jednostkowa jest przeliczana na pełne euro.
                   function unit(pln) { return EUR ? Math.round(pln / RATE) : pln; }
                   function money(v) { return v.toLocaleString(EUR ? "en-GB" : "pl-PL") + (EUR ? " €" : " zł"); }
@@ -197,9 +210,30 @@
 
                   var box = document.getElementById("price-summary");
                   var hidden = document.getElementById("estimate");
+                  var hintBox = document.getElementById("form-hints");
+                  // Podpowiedzi do wpisanych danych. To tylko uwagi: nie blokują wysyłki i nie trafiają do zgłoszenia.
+                  function hints(a, b) {
+                    var out = [], guests = num("guests"), apartments = num("apartments");
+                    var needed = guests > BUILDING + APARTMENT ? 2 : guests > BUILDING ? 1 : 0;
+                    if (guests > MAX) { out.push(T.hintMax); }
+                    else if (apartments < needed) { out.push(needed === 2 ? T.hintNeedTwo : T.hintNeedOne); }
+                    else if (guests > COMFORT && apartments === 0) { out.push(T.hintComfort); }
+                    if (a && b) {
+                      var now = new Date();
+                      var today = new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())).toISOString().slice(0, 10);
+                      if (a < today || b <= a) { out.push(T.hintDates); }
+                      else if ((window.farmiaEvents || []).some(function (e) {
+                        // ta sama reguła co przy podpowiadaniu wolnego weekendu: dni od przyjazdu do wyjazdu włącznie
+                        return e.start.slice(0, 10) <= b && e.end.slice(0, 10) > a;
+                      })) { out.push(T.hintBusy); }
+                    }
+                    hintBox.innerHTML = out.map(function (h) { return '<p class="small text-center mb-2">' + h + '</p>'; }).join("");
+                    hintBox.className = out.length ? "mb-4" : "";
+                  }
                   function render() {
                     hidden.value = "";
                     var a = document.getElementById("checkin").value, b = document.getElementById("checkout").value;
+                    hints(a, b);
                     if (!a || !b) { box.innerHTML = '<p class="text-center mb-0">' + T.noDates + '</p>'; return; }
                     var nights = Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
                     if (!(nights >= 2)) { box.innerHTML = '<p class="text-center mb-0">' + T.minStay + '</p>'; return; }

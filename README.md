@@ -148,3 +148,8 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
 - **Lewa część menu ma pięć kotwic:** `#offer`, `#pricing`, `#reservation`, `#dates` (kalendarz)
   i `#faq`. Na szerokości 992–1199 px odstępy między pozycjami są zmniejszone w `custom.css`,
   żeby ostatnia pozycja nie nachodziła na wyśrodkowane logo.
+- **Formularz podpowiada, ale nie blokuje.** Nad wyliczeniem ceny (`#form-hints`) pojawiają się uwagi do
+  wpisanych danych: ponad 15 osób bez apartamentu, za mało apartamentów na daną liczbę osób, ponad 27
+  osób, termin nachodzący na rezerwację z kalendarza, błędne daty. Teksty to klucze `hint_*`
+  w `_data/contact_form.yml`, a liczby miejsc (15, 19, 4) są stałymi w skrypcie kalkulatora
+  w `_includes/contact_form.html`. Podpowiedzi nie trafiają do wysyłanego zgłoszenia.
