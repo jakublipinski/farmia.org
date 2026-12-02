@@ -85,14 +85,8 @@
                       <input class="form-control" id="bonfires" name="bonfires" type="number" min="0" value="0" />
                     </div>
                   </div>
-                  <div class="col-md-12">
-                    <div class="mb-6">
-                      <label class="form-label" for="message">{{c.message}}</label>
-                      <textarea class="form-control" rows="5" id="message" name="message" required></textarea>
-                    </div>
-                  </div>
                   <!-- Podsumowanie ceny (wypełnia skrypt poniżej) -->
-                  <div class="col-12">
+                  <div class="col-12 mt-4">
                     <!-- podpowiedzi do wpisanych danych (liczba osób, termin); niczego nie blokują -->
                     <div id="form-hints" aria-live="polite"></div>
                     <div class="mb-3" id="price-summary" aria-live="polite"></div>
@@ -100,6 +94,13 @@
                     <p class="small text-center mb-6"><a href="/{{ page.lang }}/#faq-booking">{{c.faq_booking}}</a></p>
                     <!-- to samo wyliczenie jako tekst, wysyłane ze zgłoszeniem -->
                     <input type="hidden" id="estimate" name="estimate" value="" />
+                  </div>
+                  <!-- Wiadomość jest ostatnim polem, tuż przed przyciskiem -->
+                  <div class="col-md-12">
+                    <div class="mb-6">
+                      <label class="form-label" for="message">{{c.message}}</label>
+                      <textarea class="form-control" rows="5" id="message" name="message" required></textarea>
+                    </div>
                   </div>
                   <div class="col text-center">
                     <!-- Button -->
