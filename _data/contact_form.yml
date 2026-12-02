@@ -24,6 +24,7 @@ en:
   sum_note: This is an estimate based on our price list. We will confirm the final price in our reply.
   sum_no_dates: Enter your check-in and check-out dates to see the estimated price.
   sum_min_stay: We accept bookings for a minimum of 2 nights.
+  faq_booking: How do booking and the deposit work?
   sum_nights: night|nights|nights
   sum_guests: guest|guests|guests
   send: Send
@@ -53,6 +54,7 @@ pl:
   sum_note: To wstępne wyliczenie według cennika. Ostateczną cenę potwierdzimy w odpowiedzi.
   sum_no_dates: Podaj daty przyjazdu i wyjazdu, aby zobaczyć szacunkową cenę.
   sum_min_stay: Przyjmujemy rezerwacje na minimum 2 doby.
+  faq_booking: Jak wygląda rezerwacja i zadatek?
   sum_nights: doba|doby|dób
   sum_guests: osoba|osoby|osób
   send: Wyślij

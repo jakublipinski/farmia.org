@@ -17,7 +17,7 @@ en:
   offer2: What do we offer?
   offer3: "We rent out the whole homestead exclusively, always to one group at a time. You have the entire main building at your disposal, as well as the barn and the whole farmyard. Larger groups can add one or two apartments in the attic of our house, each for up to four people. We do not rent out single rooms, and the price of the building does not depend on the number of guests. Bookings are for a minimum of two nights."
   offer4: Main building
-  offer5: "Our main building is a freshly renovated old Prussian pigsty built of red brick. It has seven rooms, each with its own shower room, and sleeps 19. It is most comfortable for up to 15 people. The four additional places are mattresses on mezzanines reached by a ladder. The building is open all year round: underfloor heating runs on a heat pump, and there is a wood-burning stove in the living room. Bed linen, towels and cleaning are included."
+  offer5: "Our main building is a freshly renovated old Prussian pigsty built of red brick. It has seven rooms, each with its own shower room, and <a class='text-reset' href='#faq-capacity'>sleeps 19</a>. It is most comfortable for up to 15 people. The four additional places are mattresses on mezzanines reached by a ladder. The building is open all year round: underfloor heating runs on a heat pump, and there is a wood-burning stove in the living room. Bed linen, towels and cleaning are included."
   offer6: |
     On the ground floor, there are:
     1. [Hallway](#){: .text-reset data-room-open="room-hallway-open"}.
@@ -38,7 +38,7 @@ en:
       The building has underfloor heating and recuperation. The sauna is powered by an electric stove.
   offer8: The Barn
   offer9: Our barn is a masterpiece of Polish carpentry listed in the register of historic monuments. We make this space available for workshops, meals, and meetings.
-  offer10: We provide guests with 200㎡ of barn space. The floor has a concrete surface. The barn offers coolness on hot days and shelter from the wind. It is not heated. You can watch movies there, have a conversation during a meal, or practice yoga. There is light, electricity, and wireless internet access.
+  offer10: "We provide guests with 200㎡ of barn space. The floor has a concrete surface. The barn offers coolness on hot days and shelter from the wind. It is not heated. You can <a class='text-reset' href='#faq-equipment'>watch movies</a> there, have a conversation during a meal, or practice yoga. There is light, electricity, and wireless internet access."
   offer11: Farmyard
   offer12: We invite guests to use our farmyard organized based on the original Warmian farm.
   offer13: |
@@ -53,7 +53,7 @@ en:
     8. Chill area (hammocks).
     9. Main entrance.
   offer14: Meals
-  offer15: The specialty of Farmia is delicious vegetarian meals. We can also cook traditionally and always seasonally, locally, and with heart.
+  offer15: "The specialty of Farmia is delicious <a class='text-reset' href='#faq-diets'>vegetarian meals</a>. We can also cook traditionally and always seasonally, locally, and with heart."
   offer16: "Vegetarian cooking is a fascinating journey through diverse flavors and culinary techniques, allowing the discovery of healthy and tasty dishes. Our experience in this field includes a wide range of dishes, from simple salads and soups to more complex main courses. For example, our creamy pumpkin and lentil soup is highly appreciated, as is our quinoa salad with grilled vegetables and tahini sauce. We also specialize in preparing vegetarian versions of classic dishes, such as eggplant and zucchini lasagna or chickpea and spinach curry. Our kitchen is a place where the freshness of ingredients meets a passion for cooking, creating delicious and healthy meals that will satisfy even the most demanding gourmets."
 
   offer17: Pricing
@@ -62,7 +62,7 @@ en:
   offer19: Apartments in the house
   offer20: We have two large apartments in the attic of the house. Each with a bathroom and kitchenette.
   offer21: On the upper floor of our house, we offer two large apartments, each with a bathroom and kitchenette. Each can comfortably sleep up to 4 people.
-  offer22: In the autumn-winter season, the apartment in the house transforms into an atmospheric workshop space that can accommodate 13 mats.
+  offer22: "In the autumn-winter season, the apartment in the house transforms into an atmospheric <a class='text-reset' href='gallery#sunrise'>workshop space</a> that can accommodate 13 mats."
 
   offer23: Internet access
   offer24: We offer wireless Internet (WiFi) in the main building, the house, and the barn. LTE cellular coverage is also available throughout the entire area.
@@ -78,7 +78,7 @@ en:
   food: Meals (breakfast, lunch, dinner) per person per day
   sauna: Sauna (3h)
   wood: Firewood for bonfire
-  details: We accept bookings for a minimum of 2 nights. We have space for one dog at Farmia. Please inform us if you are coming with a pet.
+  details: "We accept bookings for a minimum of 2 nights. We have <a class='text-reset' href='#faq-dog'>space for one dog</a> at Farmia. Please inform us if you are coming with a pet."
   calendar1: Our calendar
   calendar2: Below you can see our confirmed reservations. Check our availability and book your date.
 pl:
@@ -86,7 +86,7 @@ pl:
   offer2: Co mamy do zaoferowania?
   offer3: "Całe siedlisko wynajmujemy na wyłączność, zawsze jednej grupie. Do dyspozycji jest cały główny budynek, a także stodoła i całe obejście. Gdy grupa jest większa, można dobrać jeden lub dwa apartamenty na poddaszu naszego domu, każdy dla maksymalnie czterech osób. Nie wynajmujemy pojedynczych pokoi, a cena budynku nie zależy od liczby osób. Przyjmujemy rezerwacje na minimum dwie doby."
   offer4: Główny budynek
-  offer5: "Nasz główny budynek to świeżo wyremontowany stary pruski chlew z czerwonej cegły. Ma siedem pokoi, każdy z własną łazienką z prysznicem, i 19 miejsc do spania. Najwygodniej śpi się w nim do 15 osób. Dodatkowe cztery miejsca to materace na antresolach, na które wchodzi się po drabince. Budynek jest całoroczny: ogrzewanie podłogowe zasila pompa ciepła, a w salonie stoi koza na drewno. Pościel, ręczniki i sprzątanie są w cenie."
+  offer5: "Nasz główny budynek to świeżo wyremontowany stary pruski chlew z czerwonej cegły. Ma siedem pokoi, każdy z własną łazienką z prysznicem, i <a class='text-reset' href='#faq-capacity'>19 miejsc do spania</a>. Najwygodniej śpi się w nim do 15 osób. Dodatkowe cztery miejsca to materace na antresolach, na które wchodzi się po drabince. Budynek jest całoroczny: ogrzewanie podłogowe zasila pompa ciepła, a w salonie stoi koza na drewno. Pościel, ręczniki i sprzątanie są w cenie."
   offer6: |
     Na parterze znajdują się:
     1. [Przedpokój](#){: .text-reset data-room-open="room-hallway-open"}.
@@ -107,7 +107,7 @@ pl:
       W budynku jest ogrzewanie podłogowe i rekuperacja. Sauna zasilana jest piecem elektrycznym.
   offer8: Stodoła
   offer9: Nasza stodoła to wpisany do rejestru zabytków majsterszyk sztuki polskiego ciesielstwa. Udostępniamy tę powierzchnię na warsztaty, posiłki, spotkania.
-  offer10: Udostępniamy gościom 200㎡ stodoły. Na podłodze jest tam betonowa posadzka. Stodoła oferuje chłód w upalne dni i osłonę przed wiatrem. Nie jest ogrzewana. Można tam oglądać filmy, porozmawiać podczas wspólnego posiłku, poćwiczyć jogę. Jest tam światło, elektryczność i bezprzewodowy dostęp do internetu.
+  offer10: "Udostępniamy gościom 200㎡ stodoły. Na podłodze jest tam betonowa posadzka. Stodoła oferuje chłód w upalne dni i osłonę przed wiatrem. Nie jest ogrzewana. Można tam <a class='text-reset' href='#faq-equipment'>oglądać filmy</a>, porozmawiać podczas wspólnego posiłku, poćwiczyć jogę. Jest tam światło, elektryczność i bezprzewodowy dostęp do internetu."
   offer11: Obejście
   offer12: Zapraszamy gości do korzystania z naszego obejścia zorganizowanego na bazie oryginalnego warmińskiego gospodarstwa.
   offer13: |
@@ -122,13 +122,13 @@ pl:
     8. Strefa relaksu (hamaki).
     9. Główny wjazd.
   offer14: Posiłki
-  offer15: Specjalnością Farmii są przepyszne posiłki wegetariańskie. Ugotujemy również tradycyjnie. Zawsze sezonowo, lokalnie i z sercem.
+  offer15: "Specjalnością Farmii są przepyszne <a class='text-reset' href='#faq-diets'>posiłki wegetariańskie</a>. Ugotujemy również tradycyjnie. Zawsze sezonowo, lokalnie i z sercem."
   offer16: "Gotowanie wegetariańskie to fascynująca podróż przez różnorodne smaki i techniki kulinarne, która pozwala odkrywać zdrowe i smaczne potrawy. Nasze doświadczenie w tej dziedzinie obejmuje szeroki wachlarz dań, od prostych sałatek, przez zupy, po bardziej skomplikowane dania główne. Przykładowo, nasza kremowa zupa z dyni i soczewicy cieszy się ogromnym uznaniem, podobnie jak sałatka z quinoa, warzywami grillowanymi i sosem tahini. Specjalizujemy się także w przygotowywaniu wegetariańskich wersji klasycznych potraw, takich jak lasagne z bakłażanem i cukinią czy curry z ciecierzycą i szpinakiem. Nasza kuchnia to miejsce, gdzie świeżość składników łączy się z pasją do gotowania, tworząc pyszne i zdrowe posiłki, które zadowolą nawet najbardziej wymagających smakoszy."
 
   offer19: Apartamenty w domu
   offer20: Dysponujemy dwoma dużymi apartamentami na poddaszu domu. Każdy z łazienką i aneksem kuchennym.
   offer21: Na górze naszego domu oferujemy dwa duże apartamenty, każdy z łazienką i aneksem kuchennym. W każdym komfortowo może spać do 4 osób.
-  offer22: W okresie jesienno-zimowym apartament na poddaszu zamienia się w klimatyczną salę warsztatową, która pomieści 13 mat.
+  offer22: "W okresie jesienno-zimowym apartament na poddaszu zamienia się w klimatyczną <a class='text-reset' href='gallery#sunrise'>salę warsztatową</a>, która pomieści 13 mat."
 
   offer23: Internet
   offer24: Dysponujemy bezprzewodowym Internetem (WiFi) na terenie głównego budynku, domu i stodoły. Na całym obszarze dostępny jest również zasięg telefonii komórkowej LTE.
@@ -147,6 +147,6 @@ pl:
   food: Wyżywienie (śniadanie, obiad, kolacja) za osobę na dobę
   sauna: Sauna (3h)
   wood: Drewno na ognisko
-  details: Przyjmujemy rezerwacje na minimum 2 doby. Na Farmii mamy miejsce na jednego psa. Prosimy o informację o przyjeździe z pupilem.
+  details: "Przyjmujemy rezerwacje na minimum 2 doby. Na Farmii mamy <a class='text-reset' href='#faq-dog'>miejsce na jednego psa</a>. Prosimy o informację o przyjeździe z pupilem."
   calendar1: Nasz kalendarz
   calendar2: Poniżej prezentujemy nasze potwierdzone rezerwacje. Sprawdź naszą dostępność i zarezerwuj swój termin.

@@ -138,6 +138,10 @@ Sam build bez serwera: `bundle exec jekyll build` (wynik w `_site/`, ignorowany 
   odpowiedzią (`a: ""`) nie jest wyświetlane, więc niedokończone odpowiedzi nie trafiają na stronę.
   Każde pytanie ma stałe `id` (wspólne dla `pl` i `en`); link do pytania to `/pl/#faq-<id>`, a skrypt
   w `faq.html` rozwija wskazaną odpowiedź. Nie zmieniamy `id` istniejących pytań.
+  Linki do pytań z innych miejsc: formularz (`/{{ page.lang }}/#faq-booking`, pełny adres, bo formularz
+  jest też na podstronach) i opis głównego budynku w `offer.yml` („19 miejsc do spania” → `#faq-capacity`).
+  Odpowiedzi przechodzą przez `markdownify`, więc linki zapisujemy w Markdownie: `[tekst](#dates)`
+  do sekcji strony głównej, `[tekst](contact)` do podstrony (adres względny, wspólny dla obu języków).
   Kwoty w odpowiedziach są wpisane ręcznie i nie pochodzą z `offer.yml` – po zmianie cennika trzeba
   je sprawdzić. Komentarze „DO POTWIERDZENIA” i „DO UZUPEŁNIENIA” w pliku oznaczają treści z dawnych
   maili (`faq_report.md`), których gospodarze jeszcze nie zatwierdzili.

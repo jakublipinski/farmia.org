@@ -93,7 +93,9 @@
                   </div>
                   <!-- Podsumowanie ceny (wypełnia skrypt poniżej) -->
                   <div class="col-12">
-                    <div class="mb-6" id="price-summary" aria-live="polite"></div>
+                    <div class="mb-3" id="price-summary" aria-live="polite"></div>
+                    <!-- link do pytania o rezerwację i zadatek; pełny adres, bo formularz jest też na podstronach -->
+                    <p class="small text-center mb-6"><a href="/{{ page.lang }}/#faq-booking">{{c.faq_booking}}</a></p>
                     <!-- to samo wyliczenie jako tekst, wysyłane ze zgłoszeniem -->
                     <input type="hidden" id="estimate" name="estimate" value="" />
                   </div>
